@@ -1,0 +1,484 @@
+[
+ {
+  "model": "Ant_Raider",
+  "triangles": 13140,
+  "lod1": 3663,
+  "parts": [
+   "Body",
+   "Leg_L_1",
+   "Leg_L_2",
+   "Leg_L_3",
+   "Antenna_L",
+   "Jaw_L",
+   "Leg_R_1",
+   "Leg_R_2",
+   "Leg_R_3",
+   "Antenna_R",
+   "Jaw_R"
+  ]
+ },
+ {
+  "model": "Spider_Ambusher",
+  "triangles": 17560,
+  "lod1": 4900,
+  "parts": [
+   "Body",
+   "Leg_L_1",
+   "Leg_L_2",
+   "Leg_L_3",
+   "Leg_L_4",
+   "Jaw_L",
+   "Leg_R_1",
+   "Leg_R_2",
+   "Leg_R_3",
+   "Leg_R_4",
+   "Jaw_R"
+  ]
+ },
+ {
+  "model": "Hornet_Hunter",
+  "triangles": 14628,
+  "lod1": 4075,
+  "parts": [
+   "Body",
+   "WingFront_L",
+   "WingRear_L",
+   "WingFront_R",
+   "WingRear_R",
+   "Leg_L_1",
+   "Leg_L_2",
+   "Leg_L_3",
+   "Antenna_L",
+   "Jaw_L",
+   "Leg_R_1",
+   "Leg_R_2",
+   "Leg_R_3",
+   "Antenna_R",
+   "Jaw_R"
+  ]
+ },
+ {
+  "model": "StagBeetle_Tank",
+  "triangles": 12472,
+  "lod1": 3476,
+  "parts": [
+   "Body",
+   "Leg_L_1",
+   "Leg_L_2",
+   "Leg_L_3",
+   "Antenna_L",
+   "Jaw_L",
+   "Leg_R_1",
+   "Leg_R_2",
+   "Leg_R_3",
+   "Antenna_R",
+   "Jaw_R"
+  ]
+ },
+ {
+  "model": "Hornet_Boss",
+  "triangles": 15940,
+  "lod1": 4442,
+  "parts": [
+   "Body",
+   "WingFront_L",
+   "WingRear_L",
+   "WingFront_R",
+   "WingRear_R",
+   "Leg_L_1",
+   "Leg_L_2",
+   "Leg_L_3",
+   "Antenna_L",
+   "Jaw_L",
+   "Leg_R_1",
+   "Leg_R_2",
+   "Leg_R_3",
+   "Antenna_R",
+   "Jaw_R"
+  ]
+ },
+ {
+  "model": "Wildflower_Bud",
+  "triangles": 2826,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "Wildflower_Bloom",
+  "triangles": 6218,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "Wildflower_Wilt",
+  "triangles": 6218,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "Pumpkin_Bud",
+  "triangles": 6686,
+  "lod1": 1872,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "Pumpkin_Bloom",
+  "triangles": 8534,
+  "lod1": 2388,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "Pumpkin_Wilt",
+  "triangles": 8534,
+  "lod1": 2388,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "Longan_Bud",
+  "triangles": 22598,
+  "lod1": 6326,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "Longan_Bloom",
+  "triangles": 28694,
+  "lod1": 8034,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "Longan_Wilt",
+  "triangles": 28694,
+  "lod1": 8034,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "Pomelo_Bud",
+  "triangles": 2826,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "Pomelo_Bloom",
+  "triangles": 4674,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "Pomelo_Wilt",
+  "triangles": 4674,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "Lychee_Bud",
+  "triangles": 29414,
+  "lod1": 8234,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "Lychee_Bloom",
+  "triangles": 32422,
+  "lod1": 9078,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "Lychee_Wilt",
+  "triangles": 32422,
+  "lod1": 9078,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "MotherTree_Hollow",
+  "triangles": 46746,
+  "lod1": 13088,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "Honeycomb_SevenCells",
+  "triangles": 976,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "Garden_Trellis",
+  "triangles": 13728,
+  "lod1": 3843,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "Garden_Ditch",
+  "triangles": 16848,
+  "lod1": 4717,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "Garden_Tree",
+  "triangles": 45882,
+  "lod1": 12846,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "QueenChamber_Building",
+  "triangles": 1056,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "QueenChamber_Active",
+  "triangles": 3980,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "WaxWorkshop_Building",
+  "triangles": 1312,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "WaxWorkshop_Active",
+  "triangles": 1888,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "BroodChamber_Building",
+  "triangles": 1312,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "BroodChamber_Active",
+  "triangles": 4176,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "HoneyPollenStorage_Building",
+  "triangles": 1312,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "HoneyPollenStorage_Active",
+  "triangles": 5024,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "DanceFloor_Building",
+  "triangles": 1056,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "DanceFloor_Active",
+  "triangles": 3680,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "GuardStation_Building",
+  "triangles": 1056,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "GuardStation_Active",
+  "triangles": 894,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "MutationInstitute_Building",
+  "triangles": 1056,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "MutationInstitute_Active",
+  "triangles": 10918,
+  "lod1": 3056,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "YoungQueenChamber_Building",
+  "triangles": 1056,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "YoungQueenChamber_Active",
+  "triangles": 4176,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "LargePollenBasket",
+  "triangles": 8256,
+  "lod1": 2310,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "ExpandedHoneyCrop",
+  "triangles": 612,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "SilkPollen",
+  "triangles": 8256,
+  "lod1": 2310,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "WindWings",
+  "triangles": 1592,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "MistAntennae",
+  "triangles": 1304,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "DurableWings",
+  "triangles": 1592,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "WaxArmor",
+  "triangles": 1456,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "VibrationWings",
+  "triangles": 2744,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "PollenShield",
+  "triangles": 1456,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "Resource_Pollen",
+  "triangles": 3894,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "Resource_Nectar",
+  "triangles": 332,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "model": "Resource_Wax",
+  "triangles": 1456,
+  "lod1": null,
+  "parts": [
+   "Body"
+  ]
+ }
+]

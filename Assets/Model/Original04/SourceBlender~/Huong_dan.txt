@@ -1,0 +1,5 @@
+VƯƠNG QUỐC MÙA HOA — TRINH SÁT VÀ VỆ BINH
+ScoutBee: Cruise bay tuần tra, Survey xoay thân và quét râu khi khảo sát, Return nghiêng thân chuyển hướng về tổ.
+GuardBee: Guard_Stance giữ cửa, Escort bay hộ tống, Shield mở cánh và đưa chân trước ra che đàn. Các clip biểu diễn tư thế; thời gian trinh sát, di chuyển và giảm sát thương do gameplay Unity điều khiển.
+Mở .blend rồi nhấn Space để xem thử. Để nhập Unity, chép FBX và Textures vào Assets, đặt Rig = Generic. Clip được dựng ở 24 fps. Lặp Cruise, Guard_Stance và Escort khi cần; canh tốc độ Survey theo thời gian khảo sát. Đặt hướng và kích thước ở GameObject cha khi ghép bốn loại ong. Vật liệu Wing membrane dùng transparency với alpha 0,31. Gán texture vào Base Map nếu Unity không tự nối. FBX chỉ chứa nhân vật; hoa và sáp là bối cảnh duyệt trong Blender.
+Mẫu cận cảnh; cần kiểm tra LOD và FPS trước khi sử dụng số lượng lớn trên Android.

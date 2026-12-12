@@ -1,0 +1,781 @@
+{
+ "models": [
+  {
+   "name": "Ant_Raider",
+   "category": "01_Enemies",
+   "triangles": 13140,
+   "path": "Assets/FlowerKingdom/Models/01_Enemies/Ant_Raider.obj"
+  },
+  {
+   "name": "Spider_Ambusher",
+   "category": "01_Enemies",
+   "triangles": 17560,
+   "path": "Assets/FlowerKingdom/Models/01_Enemies/Spider_Ambusher.obj"
+  },
+  {
+   "name": "Hornet_Hunter",
+   "category": "01_Enemies",
+   "triangles": 14628,
+   "path": "Assets/FlowerKingdom/Models/01_Enemies/Hornet_Hunter.obj"
+  },
+  {
+   "name": "StagBeetle_Tank",
+   "category": "01_Enemies",
+   "triangles": 12472,
+   "path": "Assets/FlowerKingdom/Models/01_Enemies/StagBeetle_Tank.obj"
+  },
+  {
+   "name": "Hornet_Boss",
+   "category": "01_Enemies",
+   "triangles": 15940,
+   "path": "Assets/FlowerKingdom/Models/01_Enemies/Hornet_Boss.obj"
+  },
+  {
+   "name": "Wildflower_Bud",
+   "category": "02_Flowers",
+   "triangles": 2826,
+   "path": "Assets/FlowerKingdom/Models/02_Flowers/Wildflower_Bud.obj"
+  },
+  {
+   "name": "Wildflower_Bloom",
+   "category": "02_Flowers",
+   "triangles": 6218,
+   "path": "Assets/FlowerKingdom/Models/02_Flowers/Wildflower_Bloom.obj"
+  },
+  {
+   "name": "Wildflower_Wilt",
+   "category": "02_Flowers",
+   "triangles": 6218,
+   "path": "Assets/FlowerKingdom/Models/02_Flowers/Wildflower_Wilt.obj"
+  },
+  {
+   "name": "Pumpkin_Bud",
+   "category": "02_Flowers",
+   "triangles": 6686,
+   "path": "Assets/FlowerKingdom/Models/02_Flowers/Pumpkin_Bud.obj"
+  },
+  {
+   "name": "Pumpkin_Bloom",
+   "category": "02_Flowers",
+   "triangles": 8534,
+   "path": "Assets/FlowerKingdom/Models/02_Flowers/Pumpkin_Bloom.obj"
+  },
+  {
+   "name": "Pumpkin_Wilt",
+   "category": "02_Flowers",
+   "triangles": 8534,
+   "path": "Assets/FlowerKingdom/Models/02_Flowers/Pumpkin_Wilt.obj"
+  },
+  {
+   "name": "Longan_Bud",
+   "category": "02_Flowers",
+   "triangles": 22598,
+   "path": "Assets/FlowerKingdom/Models/02_Flowers/Longan_Bud.obj"
+  },
+  {
+   "name": "Longan_Bloom",
+   "category": "02_Flowers",
+   "triangles": 28694,
+   "path": "Assets/FlowerKingdom/Models/02_Flowers/Longan_Bloom.obj"
+  },
+  {
+   "name": "Longan_Wilt",
+   "category": "02_Flowers",
+   "triangles": 28694,
+   "path": "Assets/FlowerKingdom/Models/02_Flowers/Longan_Wilt.obj"
+  },
+  {
+   "name": "Pomelo_Bud",
+   "category": "02_Flowers",
+   "triangles": 2826,
+   "path": "Assets/FlowerKingdom/Models/02_Flowers/Pomelo_Bud.obj"
+  },
+  {
+   "name": "Pomelo_Bloom",
+   "category": "02_Flowers",
+   "triangles": 4674,
+   "path": "Assets/FlowerKingdom/Models/02_Flowers/Pomelo_Bloom.obj"
+  },
+  {
+   "name": "Pomelo_Wilt",
+   "category": "02_Flowers",
+   "triangles": 4674,
+   "path": "Assets/FlowerKingdom/Models/02_Flowers/Pomelo_Wilt.obj"
+  },
+  {
+   "name": "Lychee_Bud",
+   "category": "02_Flowers",
+   "triangles": 29414,
+   "path": "Assets/FlowerKingdom/Models/02_Flowers/Lychee_Bud.obj"
+  },
+  {
+   "name": "Lychee_Bloom",
+   "category": "02_Flowers",
+   "triangles": 32422,
+   "path": "Assets/FlowerKingdom/Models/02_Flowers/Lychee_Bloom.obj"
+  },
+  {
+   "name": "Lychee_Wilt",
+   "category": "02_Flowers",
+   "triangles": 32422,
+   "path": "Assets/FlowerKingdom/Models/02_Flowers/Lychee_Wilt.obj"
+  },
+  {
+   "name": "MotherTree_Hollow",
+   "category": "03_Environment",
+   "triangles": 46746,
+   "path": "Assets/FlowerKingdom/Models/03_Environment/MotherTree_Hollow.obj"
+  },
+  {
+   "name": "Honeycomb_SevenCells",
+   "category": "03_Environment",
+   "triangles": 976,
+   "path": "Assets/FlowerKingdom/Models/03_Environment/Honeycomb_SevenCells.obj"
+  },
+  {
+   "name": "Garden_Trellis",
+   "category": "03_Environment",
+   "triangles": 13728,
+   "path": "Assets/FlowerKingdom/Models/03_Environment/Garden_Trellis.obj"
+  },
+  {
+   "name": "Garden_Ditch",
+   "category": "03_Environment",
+   "triangles": 16848,
+   "path": "Assets/FlowerKingdom/Models/03_Environment/Garden_Ditch.obj"
+  },
+  {
+   "name": "Garden_Tree",
+   "category": "03_Environment",
+   "triangles": 45882,
+   "path": "Assets/FlowerKingdom/Models/03_Environment/Garden_Tree.obj"
+  },
+  {
+   "name": "QueenChamber_Building",
+   "category": "04_Rooms",
+   "triangles": 1056,
+   "path": "Assets/FlowerKingdom/Models/04_Rooms/QueenChamber_Building.obj"
+  },
+  {
+   "name": "QueenChamber_Active",
+   "category": "04_Rooms",
+   "triangles": 3980,
+   "path": "Assets/FlowerKingdom/Models/04_Rooms/QueenChamber_Active.obj"
+  },
+  {
+   "name": "WaxWorkshop_Building",
+   "category": "04_Rooms",
+   "triangles": 1312,
+   "path": "Assets/FlowerKingdom/Models/04_Rooms/WaxWorkshop_Building.obj"
+  },
+  {
+   "name": "WaxWorkshop_Active",
+   "category": "04_Rooms",
+   "triangles": 1888,
+   "path": "Assets/FlowerKingdom/Models/04_Rooms/WaxWorkshop_Active.obj"
+  },
+  {
+   "name": "BroodChamber_Building",
+   "category": "04_Rooms",
+   "triangles": 1312,
+   "path": "Assets/FlowerKingdom/Models/04_Rooms/BroodChamber_Building.obj"
+  },
+  {
+   "name": "BroodChamber_Active",
+   "category": "04_Rooms",
+   "triangles": 4176,
+   "path": "Assets/FlowerKingdom/Models/04_Rooms/BroodChamber_Active.obj"
+  },
+  {
+   "name": "HoneyPollenStorage_Building",
+   "category": "04_Rooms",
+   "triangles": 1312,
+   "path": "Assets/FlowerKingdom/Models/04_Rooms/HoneyPollenStorage_Building.obj"
+  },
+  {
+   "name": "HoneyPollenStorage_Active",
+   "category": "04_Rooms",
+   "triangles": 5024,
+   "path": "Assets/FlowerKingdom/Models/04_Rooms/HoneyPollenStorage_Active.obj"
+  },
+  {
+   "name": "DanceFloor_Building",
+   "category": "04_Rooms",
+   "triangles": 1056,
+   "path": "Assets/FlowerKingdom/Models/04_Rooms/DanceFloor_Building.obj"
+  },
+  {
+   "name": "DanceFloor_Active",
+   "category": "04_Rooms",
+   "triangles": 3680,
+   "path": "Assets/FlowerKingdom/Models/04_Rooms/DanceFloor_Active.obj"
+  },
+  {
+   "name": "GuardStation_Building",
+   "category": "04_Rooms",
+   "triangles": 1056,
+   "path": "Assets/FlowerKingdom/Models/04_Rooms/GuardStation_Building.obj"
+  },
+  {
+   "name": "GuardStation_Active",
+   "category": "04_Rooms",
+   "triangles": 894,
+   "path": "Assets/FlowerKingdom/Models/04_Rooms/GuardStation_Active.obj"
+  },
+  {
+   "name": "MutationInstitute_Building",
+   "category": "04_Rooms",
+   "triangles": 1056,
+   "path": "Assets/FlowerKingdom/Models/04_Rooms/MutationInstitute_Building.obj"
+  },
+  {
+   "name": "MutationInstitute_Active",
+   "category": "04_Rooms",
+   "triangles": 10918,
+   "path": "Assets/FlowerKingdom/Models/04_Rooms/MutationInstitute_Active.obj"
+  },
+  {
+   "name": "YoungQueenChamber_Building",
+   "category": "04_Rooms",
+   "triangles": 1056,
+   "path": "Assets/FlowerKingdom/Models/04_Rooms/YoungQueenChamber_Building.obj"
+  },
+  {
+   "name": "YoungQueenChamber_Active",
+   "category": "04_Rooms",
+   "triangles": 4176,
+   "path": "Assets/FlowerKingdom/Models/04_Rooms/YoungQueenChamber_Active.obj"
+  },
+  {
+   "name": "LargePollenBasket",
+   "category": "05_Mutations",
+   "triangles": 8256,
+   "path": "Assets/FlowerKingdom/Models/05_Mutations/LargePollenBasket.obj"
+  },
+  {
+   "name": "ExpandedHoneyCrop",
+   "category": "05_Mutations",
+   "triangles": 612,
+   "path": "Assets/FlowerKingdom/Models/05_Mutations/ExpandedHoneyCrop.obj"
+  },
+  {
+   "name": "SilkPollen",
+   "category": "05_Mutations",
+   "triangles": 8256,
+   "path": "Assets/FlowerKingdom/Models/05_Mutations/SilkPollen.obj"
+  },
+  {
+   "name": "WindWings",
+   "category": "05_Mutations",
+   "triangles": 1592,
+   "path": "Assets/FlowerKingdom/Models/05_Mutations/WindWings.obj"
+  },
+  {
+   "name": "MistAntennae",
+   "category": "05_Mutations",
+   "triangles": 1304,
+   "path": "Assets/FlowerKingdom/Models/05_Mutations/MistAntennae.obj"
+  },
+  {
+   "name": "DurableWings",
+   "category": "05_Mutations",
+   "triangles": 1592,
+   "path": "Assets/FlowerKingdom/Models/05_Mutations/DurableWings.obj"
+  },
+  {
+   "name": "WaxArmor",
+   "category": "05_Mutations",
+   "triangles": 1456,
+   "path": "Assets/FlowerKingdom/Models/05_Mutations/WaxArmor.obj"
+  },
+  {
+   "name": "VibrationWings",
+   "category": "05_Mutations",
+   "triangles": 2744,
+   "path": "Assets/FlowerKingdom/Models/05_Mutations/VibrationWings.obj"
+  },
+  {
+   "name": "PollenShield",
+   "category": "05_Mutations",
+   "triangles": 1456,
+   "path": "Assets/FlowerKingdom/Models/05_Mutations/PollenShield.obj"
+  },
+  {
+   "name": "Resource_Pollen",
+   "category": "06_Resources",
+   "triangles": 3894,
+   "path": "Assets/FlowerKingdom/Models/06_Resources/Resource_Pollen.obj"
+  },
+  {
+   "name": "Resource_Nectar",
+   "category": "06_Resources",
+   "triangles": 332,
+   "path": "Assets/FlowerKingdom/Models/06_Resources/Resource_Nectar.obj"
+  },
+  {
+   "name": "Resource_Wax",
+   "category": "06_Resources",
+   "triangles": 1456,
+   "path": "Assets/FlowerKingdom/Models/06_Resources/Resource_Wax.obj"
+  }
+ ],
+ "rigs": [
+  {
+   "name": "Ant_Raider",
+   "parts": [
+    {
+     "name": "Body",
+     "path": "Assets/FlowerKingdom/RigParts/Ant_Raider/Body.obj",
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "name": "Antenna_L",
+     "path": "Assets/FlowerKingdom/RigParts/Ant_Raider/Antenna_L.obj",
+     "x": -0.12999999523162842,
+     "y": 0.7799999713897705,
+     "z": 0.8600000143051147
+    },
+    {
+     "name": "Jaw_L",
+     "path": "Assets/FlowerKingdom/RigParts/Ant_Raider/Jaw_L.obj",
+     "x": -0.15000000596046448,
+     "y": 0.5799999833106995,
+     "z": 0.9800000190734863
+    },
+    {
+     "name": "Leg_L_1",
+     "path": "Assets/FlowerKingdom/RigParts/Ant_Raider/Leg_L_1.obj",
+     "x": -0.11999999731779099,
+     "y": 0.5799999833106995,
+     "z": 0.3499999940395355
+    },
+    {
+     "name": "Leg_L_2",
+     "path": "Assets/FlowerKingdom/RigParts/Ant_Raider/Leg_L_2.obj",
+     "x": -0.11999999731779099,
+     "y": 0.5799999833106995,
+     "z": 0.10999999940395355
+    },
+    {
+     "name": "Leg_L_3",
+     "path": "Assets/FlowerKingdom/RigParts/Ant_Raider/Leg_L_3.obj",
+     "x": -0.11999999731779099,
+     "y": 0.5799999833106995,
+     "z": -0.12999999523162842
+    },
+    {
+     "name": "Antenna_R",
+     "path": "Assets/FlowerKingdom/RigParts/Ant_Raider/Antenna_R.obj",
+     "x": 0.12999999523162842,
+     "y": 0.7799999713897705,
+     "z": 0.8600000143051147
+    },
+    {
+     "name": "Jaw_R",
+     "path": "Assets/FlowerKingdom/RigParts/Ant_Raider/Jaw_R.obj",
+     "x": 0.15000000596046448,
+     "y": 0.5799999833106995,
+     "z": 0.9800000190734863
+    },
+    {
+     "name": "Leg_R_1",
+     "path": "Assets/FlowerKingdom/RigParts/Ant_Raider/Leg_R_1.obj",
+     "x": 0.11999999731779099,
+     "y": 0.5799999833106995,
+     "z": 0.3499999940395355
+    },
+    {
+     "name": "Leg_R_2",
+     "path": "Assets/FlowerKingdom/RigParts/Ant_Raider/Leg_R_2.obj",
+     "x": 0.11999999731779099,
+     "y": 0.5799999833106995,
+     "z": 0.10999999940395355
+    },
+    {
+     "name": "Leg_R_3",
+     "path": "Assets/FlowerKingdom/RigParts/Ant_Raider/Leg_R_3.obj",
+     "x": 0.11999999731779099,
+     "y": 0.5799999833106995,
+     "z": -0.12999999523162842
+    }
+   ],
+   "flying": false
+  },
+  {
+   "name": "Spider_Ambusher",
+   "parts": [
+    {
+     "name": "Body",
+     "path": "Assets/FlowerKingdom/RigParts/Spider_Ambusher/Body.obj",
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "name": "Leg_L_1",
+     "path": "Assets/FlowerKingdom/RigParts/Spider_Ambusher/Leg_L_1.obj",
+     "x": -0.23999999463558197,
+     "y": 0.5799999833106995,
+     "z": 0.4399999976158142
+    },
+    {
+     "name": "Leg_L_2",
+     "path": "Assets/FlowerKingdom/RigParts/Spider_Ambusher/Leg_L_2.obj",
+     "x": -0.23999999463558197,
+     "y": 0.5799999833106995,
+     "z": 0.23000000417232513
+    },
+    {
+     "name": "Leg_L_3",
+     "path": "Assets/FlowerKingdom/RigParts/Spider_Ambusher/Leg_L_3.obj",
+     "x": -0.23999999463558197,
+     "y": 0.5799999833106995,
+     "z": 0.019999999552965164
+    },
+    {
+     "name": "Leg_L_4",
+     "path": "Assets/FlowerKingdom/RigParts/Spider_Ambusher/Leg_L_4.obj",
+     "x": -0.23999999463558197,
+     "y": 0.5799999833106995,
+     "z": -0.1899999976158142
+    },
+    {
+     "name": "Jaw_L",
+     "path": "Assets/FlowerKingdom/RigParts/Spider_Ambusher/Jaw_L.obj",
+     "x": -0.15000000596046448,
+     "y": 0.5799999833106995,
+     "z": 0.8299999833106995
+    },
+    {
+     "name": "Leg_R_1",
+     "path": "Assets/FlowerKingdom/RigParts/Spider_Ambusher/Leg_R_1.obj",
+     "x": 0.23999999463558197,
+     "y": 0.5799999833106995,
+     "z": 0.4399999976158142
+    },
+    {
+     "name": "Leg_R_2",
+     "path": "Assets/FlowerKingdom/RigParts/Spider_Ambusher/Leg_R_2.obj",
+     "x": 0.23999999463558197,
+     "y": 0.5799999833106995,
+     "z": 0.23000000417232513
+    },
+    {
+     "name": "Leg_R_3",
+     "path": "Assets/FlowerKingdom/RigParts/Spider_Ambusher/Leg_R_3.obj",
+     "x": 0.23999999463558197,
+     "y": 0.5799999833106995,
+     "z": 0.019999999552965164
+    },
+    {
+     "name": "Leg_R_4",
+     "path": "Assets/FlowerKingdom/RigParts/Spider_Ambusher/Leg_R_4.obj",
+     "x": 0.23999999463558197,
+     "y": 0.5799999833106995,
+     "z": -0.1899999976158142
+    },
+    {
+     "name": "Jaw_R",
+     "path": "Assets/FlowerKingdom/RigParts/Spider_Ambusher/Jaw_R.obj",
+     "x": 0.15000000596046448,
+     "y": 0.5799999833106995,
+     "z": 0.8299999833106995
+    }
+   ],
+   "flying": false
+  },
+  {
+   "name": "Hornet_Hunter",
+   "parts": [
+    {
+     "name": "Body",
+     "path": "Assets/FlowerKingdom/RigParts/Hornet_Hunter/Body.obj",
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "name": "Antenna_L",
+     "path": "Assets/FlowerKingdom/RigParts/Hornet_Hunter/Antenna_L.obj",
+     "x": -0.12999999523162842,
+     "y": 0.7799999713897705,
+     "z": 0.8600000143051147
+    },
+    {
+     "name": "WingFront_L",
+     "path": "Assets/FlowerKingdom/RigParts/Hornet_Hunter/WingFront_L.obj",
+     "x": -0.17000000178813934,
+     "y": 0.9700000286102295,
+     "z": 0.10999999940395355
+    },
+    {
+     "name": "WingRear_L",
+     "path": "Assets/FlowerKingdom/RigParts/Hornet_Hunter/WingRear_L.obj",
+     "x": -0.17000000178813934,
+     "y": 0.9700000286102295,
+     "z": -0.1899999976158142
+    },
+    {
+     "name": "Jaw_L",
+     "path": "Assets/FlowerKingdom/RigParts/Hornet_Hunter/Jaw_L.obj",
+     "x": -0.15000000596046448,
+     "y": 0.5799999833106995,
+     "z": 0.8299999833106995
+    },
+    {
+     "name": "Leg_L_1",
+     "path": "Assets/FlowerKingdom/RigParts/Hornet_Hunter/Leg_L_1.obj",
+     "x": -0.23999999463558197,
+     "y": 0.6600000262260437,
+     "z": 0.3499999940395355
+    },
+    {
+     "name": "Leg_L_2",
+     "path": "Assets/FlowerKingdom/RigParts/Hornet_Hunter/Leg_L_2.obj",
+     "x": -0.23999999463558197,
+     "y": 0.6600000262260437,
+     "z": 0.10999999940395355
+    },
+    {
+     "name": "Leg_L_3",
+     "path": "Assets/FlowerKingdom/RigParts/Hornet_Hunter/Leg_L_3.obj",
+     "x": -0.23999999463558197,
+     "y": 0.6600000262260437,
+     "z": -0.12999999523162842
+    },
+    {
+     "name": "Antenna_R",
+     "path": "Assets/FlowerKingdom/RigParts/Hornet_Hunter/Antenna_R.obj",
+     "x": 0.12999999523162842,
+     "y": 0.7799999713897705,
+     "z": 0.8600000143051147
+    },
+    {
+     "name": "WingFront_R",
+     "path": "Assets/FlowerKingdom/RigParts/Hornet_Hunter/WingFront_R.obj",
+     "x": 0.17000000178813934,
+     "y": 0.9700000286102295,
+     "z": 0.10999999940395355
+    },
+    {
+     "name": "WingRear_R",
+     "path": "Assets/FlowerKingdom/RigParts/Hornet_Hunter/WingRear_R.obj",
+     "x": 0.17000000178813934,
+     "y": 0.9700000286102295,
+     "z": -0.1899999976158142
+    },
+    {
+     "name": "Jaw_R",
+     "path": "Assets/FlowerKingdom/RigParts/Hornet_Hunter/Jaw_R.obj",
+     "x": 0.15000000596046448,
+     "y": 0.5799999833106995,
+     "z": 0.8299999833106995
+    },
+    {
+     "name": "Leg_R_1",
+     "path": "Assets/FlowerKingdom/RigParts/Hornet_Hunter/Leg_R_1.obj",
+     "x": 0.23999999463558197,
+     "y": 0.6600000262260437,
+     "z": 0.3499999940395355
+    },
+    {
+     "name": "Leg_R_2",
+     "path": "Assets/FlowerKingdom/RigParts/Hornet_Hunter/Leg_R_2.obj",
+     "x": 0.23999999463558197,
+     "y": 0.6600000262260437,
+     "z": 0.10999999940395355
+    },
+    {
+     "name": "Leg_R_3",
+     "path": "Assets/FlowerKingdom/RigParts/Hornet_Hunter/Leg_R_3.obj",
+     "x": 0.23999999463558197,
+     "y": 0.6600000262260437,
+     "z": -0.12999999523162842
+    }
+   ],
+   "flying": true
+  },
+  {
+   "name": "StagBeetle_Tank",
+   "parts": [
+    {
+     "name": "Body",
+     "path": "Assets/FlowerKingdom/RigParts/StagBeetle_Tank/Body.obj",
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "name": "Jaw_L",
+     "path": "Assets/FlowerKingdom/RigParts/StagBeetle_Tank/Jaw_L.obj",
+     "x": -0.15000000596046448,
+     "y": 0.5799999833106995,
+     "z": 0.8299999833106995
+    },
+    {
+     "name": "Leg_L_1",
+     "path": "Assets/FlowerKingdom/RigParts/StagBeetle_Tank/Leg_L_1.obj",
+     "x": -0.23999999463558197,
+     "y": 0.5799999833106995,
+     "z": 0.3499999940395355
+    },
+    {
+     "name": "Leg_L_2",
+     "path": "Assets/FlowerKingdom/RigParts/StagBeetle_Tank/Leg_L_2.obj",
+     "x": -0.23999999463558197,
+     "y": 0.5799999833106995,
+     "z": 0.10999999940395355
+    },
+    {
+     "name": "Leg_L_3",
+     "path": "Assets/FlowerKingdom/RigParts/StagBeetle_Tank/Leg_L_3.obj",
+     "x": -0.23999999463558197,
+     "y": 0.5799999833106995,
+     "z": -0.12999999523162842
+    },
+    {
+     "name": "Jaw_R",
+     "path": "Assets/FlowerKingdom/RigParts/StagBeetle_Tank/Jaw_R.obj",
+     "x": 0.15000000596046448,
+     "y": 0.5799999833106995,
+     "z": 0.8299999833106995
+    },
+    {
+     "name": "Leg_R_1",
+     "path": "Assets/FlowerKingdom/RigParts/StagBeetle_Tank/Leg_R_1.obj",
+     "x": 0.23999999463558197,
+     "y": 0.5799999833106995,
+     "z": 0.3499999940395355
+    },
+    {
+     "name": "Leg_R_2",
+     "path": "Assets/FlowerKingdom/RigParts/StagBeetle_Tank/Leg_R_2.obj",
+     "x": 0.23999999463558197,
+     "y": 0.5799999833106995,
+     "z": 0.10999999940395355
+    },
+    {
+     "name": "Leg_R_3",
+     "path": "Assets/FlowerKingdom/RigParts/StagBeetle_Tank/Leg_R_3.obj",
+     "x": 0.23999999463558197,
+     "y": 0.5799999833106995,
+     "z": -0.12999999523162842
+    }
+   ],
+   "flying": false
+  },
+  {
+   "name": "Hornet_Boss",
+   "parts": [
+    {
+     "name": "Body",
+     "path": "Assets/FlowerKingdom/RigParts/Hornet_Boss/Body.obj",
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "name": "Antenna_L",
+     "path": "Assets/FlowerKingdom/RigParts/Hornet_Boss/Antenna_L.obj",
+     "x": -0.16249999403953552,
+     "y": 0.967199981212616,
+     "z": 1.0922000408172607
+    },
+    {
+     "name": "WingFront_L",
+     "path": "Assets/FlowerKingdom/RigParts/Hornet_Boss/WingFront_L.obj",
+     "x": -0.21250000596046448,
+     "y": 1.2028000354766846,
+     "z": 0.1396999955177307
+    },
+    {
+     "name": "WingRear_L",
+     "path": "Assets/FlowerKingdom/RigParts/Hornet_Boss/WingRear_L.obj",
+     "x": -0.21250000596046448,
+     "y": 1.2028000354766846,
+     "z": -0.24130000174045563
+    },
+    {
+     "name": "Jaw_L",
+     "path": "Assets/FlowerKingdom/RigParts/Hornet_Boss/Jaw_L.obj",
+     "x": -0.1875,
+     "y": 0.7191999554634094,
+     "z": 1.0541000366210938
+    },
+    {
+     "name": "Leg_L_1",
+     "path": "Assets/FlowerKingdom/RigParts/Hornet_Boss/Leg_L_1.obj",
+     "x": -0.29999998211860657,
+     "y": 0.8184000253677368,
+     "z": 0.44449999928474426
+    },
+    {
+     "name": "Leg_L_2",
+     "path": "Assets/FlowerKingdom/RigParts/Hornet_Boss/Leg_L_2.obj",
+     "x": -0.29999998211860657,
+     "y": 0.8184000253677368,
+     "z": 0.1396999955177307
+    },
+    {
+     "name": "Leg_L_3",
+     "path": "Assets/FlowerKingdom/RigParts/Hornet_Boss/Leg_L_3.obj",
+     "x": -0.29999998211860657,
+     "y": 0.8184000253677368,
+     "z": -0.16509999334812164
+    },
+    {
+     "name": "Antenna_R",
+     "path": "Assets/FlowerKingdom/RigParts/Hornet_Boss/Antenna_R.obj",
+     "x": 0.16249999403953552,
+     "y": 0.967199981212616,
+     "z": 1.0922000408172607
+    },
+    {
+     "name": "WingFront_R",
+     "path": "Assets/FlowerKingdom/RigParts/Hornet_Boss/WingFront_R.obj",
+     "x": 0.21250000596046448,
+     "y": 1.2028000354766846,
+     "z": 0.1396999955177307
+    },
+    {
+     "name": "WingRear_R",
+     "path": "Assets/FlowerKingdom/RigParts/Hornet_Boss/WingRear_R.obj",
+     "x": 0.21250000596046448,
+     "y": 1.2028000354766846,
+     "z": -0.24130000174045563
+    },
+    {
+     "name": "Jaw_R",
+     "path": "Assets/FlowerKingdom/RigParts/Hornet_Boss/Jaw_R.obj",
+     "x": 0.1875,
+     "y": 0.7191999554634094,
+     "z": 1.0541000366210938
+    },
+    {
+     "name": "Leg_R_1",
+     "path": "Assets/FlowerKingdom/RigParts/Hornet_Boss/Leg_R_1.obj",
+     "x": 0.29999998211860657,
+     "y": 0.8184000253677368,
+     "z": 0.44449999928474426
+    },
+    {
+     "name": "Leg_R_2",
+     "path": "Assets/FlowerKingdom/RigParts/Hornet_Boss/Leg_R_2.obj",
+     "x": 0.29999998211860657,
+     "y": 0.8184000253677368,
+     "z": 0.1396999955177307
+    },
+    {
+     "name": "Leg_R_3",
+     "path": "Assets/FlowerKingdom/RigParts/Hornet_Boss/Leg_R_3.obj",
+     "x": 0.29999998211860657,
+     "y": 0.8184000253677368,
+     "z": -0.16509999334812164
+    }
+   ],
+   "flying": true
+  }
+ ]
+}

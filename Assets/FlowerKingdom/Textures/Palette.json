@@ -1,0 +1,326 @@
+{
+  "materials": [
+    {
+      "name": "black",
+      "hex": "#26201b",
+      "alpha": 1.0,
+      "smoothness": 0.78,
+      "textureIsColor": true
+    },
+    {
+      "name": "dark",
+      "hex": "#382c23",
+      "alpha": 1.0,
+      "smoothness": 0.46,
+      "textureIsColor": true
+    },
+    {
+      "name": "brown",
+      "hex": "#4c3828",
+      "alpha": 1.0,
+      "smoothness": 0.23,
+      "textureIsColor": true
+    },
+    {
+      "name": "rust",
+      "hex": "#9c653a",
+      "alpha": 1.0,
+      "smoothness": 0.46,
+      "textureIsColor": true
+    },
+    {
+      "name": "orange",
+      "hex": "#c56d1f",
+      "alpha": 1.0,
+      "smoothness": 0.23,
+      "textureIsColor": true
+    },
+    {
+      "name": "gold",
+      "hex": "#e8a230",
+      "alpha": 1.0,
+      "smoothness": 0.23,
+      "textureIsColor": true
+    },
+    {
+      "name": "honey",
+      "hex": "#b66c22",
+      "alpha": 1.0,
+      "smoothness": 0.78,
+      "textureIsColor": true
+    },
+    {
+      "name": "wax",
+      "hex": "#dfbc7a",
+      "alpha": 1.0,
+      "smoothness": 0.38,
+      "textureIsColor": true
+    },
+    {
+      "name": "cream",
+      "hex": "#efdaac",
+      "alpha": 1.0,
+      "smoothness": 0.38,
+      "textureIsColor": true
+    },
+    {
+      "name": "pollen",
+      "hex": "#dc8026",
+      "alpha": 1.0,
+      "smoothness": 0.23,
+      "textureIsColor": true
+    },
+    {
+      "name": "green",
+      "hex": "#42603c",
+      "alpha": 1.0,
+      "smoothness": 0.23,
+      "textureIsColor": true
+    },
+    {
+      "name": "leaf",
+      "hex": "#5d7747",
+      "alpha": 1.0,
+      "smoothness": 0.23,
+      "textureIsColor": true
+    },
+    {
+      "name": "stem",
+      "hex": "#4a5935",
+      "alpha": 1.0,
+      "smoothness": 0.23,
+      "textureIsColor": true
+    },
+    {
+      "name": "bark",
+      "hex": "#5f4838",
+      "alpha": 1.0,
+      "smoothness": 0.18,
+      "textureIsColor": true
+    },
+    {
+      "name": "barkdark",
+      "hex": "#413329",
+      "alpha": 1.0,
+      "smoothness": 0.23,
+      "textureIsColor": true
+    },
+    {
+      "name": "barklight",
+      "hex": "#836445",
+      "alpha": 1.0,
+      "smoothness": 0.23,
+      "textureIsColor": true
+    },
+    {
+      "name": "water",
+      "hex": "#547c77",
+      "alpha": 0.72,
+      "smoothness": 0.78,
+      "textureIsColor": false
+    },
+    {
+      "name": "soil",
+      "hex": "#6e5842",
+      "alpha": 1.0,
+      "smoothness": 0.18,
+      "textureIsColor": true
+    },
+    {
+      "name": "stone",
+      "hex": "#898578",
+      "alpha": 1.0,
+      "smoothness": 0.23,
+      "textureIsColor": false
+    },
+    {
+      "name": "silk",
+      "hex": "#d3ceb0",
+      "alpha": 1.0,
+      "smoothness": 0.23,
+      "textureIsColor": true
+    },
+    {
+      "name": "wing",
+      "hex": "#c3c2a1",
+      "alpha": 0.31,
+      "smoothness": 0.42,
+      "textureIsColor": true
+    },
+    {
+      "name": "vein",
+      "hex": "#8c8c76",
+      "alpha": 1.0,
+      "smoothness": 0.23,
+      "textureIsColor": true
+    },
+    {
+      "name": "red",
+      "hex": "#762f25",
+      "alpha": 1.0,
+      "smoothness": 0.23,
+      "textureIsColor": false
+    },
+    {
+      "name": "purple",
+      "hex": "#8c7d82",
+      "alpha": 1.0,
+      "smoothness": 0.23,
+      "textureIsColor": false
+    },
+    {
+      "name": "white",
+      "hex": "#f0dfb8",
+      "alpha": 1.0,
+      "smoothness": 0.23,
+      "textureIsColor": true
+    },
+    {
+      "name": "pink",
+      "hex": "#c58b88",
+      "alpha": 1.0,
+      "smoothness": 0.23,
+      "textureIsColor": false
+    },
+    {
+      "name": "yellow",
+      "hex": "#f6c856",
+      "alpha": 1.0,
+      "smoothness": 0.23,
+      "textureIsColor": true
+    },
+    {
+      "name": "blue",
+      "hex": "#829b98",
+      "alpha": 1.0,
+      "smoothness": 0.23,
+      "textureIsColor": false
+    },
+    {
+      "name": "teal",
+      "hex": "#64877b",
+      "alpha": 1.0,
+      "smoothness": 0.23,
+      "textureIsColor": false
+    },
+    {
+      "name": "ivory",
+      "hex": "#f7dda5",
+      "alpha": 1.0,
+      "smoothness": 0.23,
+      "textureIsColor": false
+    },
+    {
+      "name": "fur",
+      "hex": "#90663a",
+      "alpha": 1.0,
+      "smoothness": 0.18,
+      "textureIsColor": true
+    },
+    {
+      "name": "fur_dark",
+      "hex": "#5d3c25",
+      "alpha": 1.0,
+      "smoothness": 0.18,
+      "textureIsColor": true
+    },
+    {
+      "name": "fur_light",
+      "hex": "#a59059",
+      "alpha": 1.0,
+      "smoothness": 0.18,
+      "textureIsColor": true
+    },
+    {
+      "name": "moss",
+      "hex": "#435532",
+      "alpha": 1.0,
+      "smoothness": 0.18,
+      "textureIsColor": true
+    },
+    {
+      "name": "moss_light",
+      "hex": "#677a4f",
+      "alpha": 1.0,
+      "smoothness": 0.23,
+      "textureIsColor": true
+    },
+    {
+      "name": "eye_glint",
+      "hex": "#eddbb2",
+      "alpha": 1.0,
+      "smoothness": 0.23,
+      "textureIsColor": true
+    },
+    {
+      "name": "chitin_light",
+      "hex": "#aa6832",
+      "alpha": 1.0,
+      "smoothness": 0.23,
+      "textureIsColor": true
+    },
+    {
+      "name": "antCuticle",
+      "hex": "#411d12",
+      "alpha": 1,
+      "smoothness": 0.65,
+      "textureIsColor": true
+    },
+    {
+      "name": "antGaster",
+      "hex": "#281510",
+      "alpha": 1,
+      "smoothness": 0.78,
+      "textureIsColor": true
+    },
+    {
+      "name": "jointAmber",
+      "hex": "#75401e",
+      "alpha": 1,
+      "smoothness": 0.48,
+      "textureIsColor": true
+    },
+    {
+      "name": "spiderVelvet",
+      "hex": "#3e3227",
+      "alpha": 1,
+      "smoothness": 0.24,
+      "textureIsColor": true
+    },
+    {
+      "name": "spiderMark",
+      "hex": "#88775a",
+      "alpha": 1,
+      "smoothness": 0.33,
+      "textureIsColor": true
+    },
+    {
+      "name": "hornetCoat",
+      "hex": "#231c18",
+      "alpha": 1,
+      "smoothness": 0.58,
+      "textureIsColor": true
+    },
+    {
+      "name": "ochreBand",
+      "hex": "#b87125",
+      "alpha": 1,
+      "smoothness": 0.52,
+      "textureIsColor": true
+    },
+    {
+      "name": "beetleShell",
+      "hex": "#252b23",
+      "alpha": 1,
+      "smoothness": 0.82,
+      "textureIsColor": true
+    },
+    {
+      "name": "compoundEye",
+      "hex": "#1e1915",
+      "alpha": 1,
+      "smoothness": 0.82,
+      "textureIsColor": true
+    }
+  ]
+}

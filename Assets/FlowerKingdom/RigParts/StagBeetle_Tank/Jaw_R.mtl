@@ -1,0 +1,8 @@
+newmtl rust
+Kd 0.6118 0.3961 0.2275
+d 1.000
+
+newmtl beetleShell
+Kd 0.1451 0.1686 0.1373
+d 1.000
+

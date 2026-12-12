@@ -1,0 +1,24 @@
+newmtl rust
+Kd 0.6118 0.3961 0.2275
+d 1.000
+
+newmtl fur_dark
+Kd 0.3647 0.2353 0.1451
+d 1.000
+
+newmtl jointAmber
+Kd 0.4588 0.2510 0.1176
+d 1.000
+
+newmtl hornetCoat
+Kd 0.1373 0.1098 0.0941
+d 1.000
+
+newmtl ochreBand
+Kd 0.7216 0.4431 0.1451
+d 1.000
+
+newmtl compoundEye
+Kd 0.1176 0.0980 0.0824
+d 1.000
+

@@ -1,0 +1,2587 @@
+{
+ "items": [
+  {
+   "name": "MotherTree_Hollow",
+   "x": -4,
+   "y": 0,
+   "z": 1,
+   "scale": 1,
+   "yaw": 0,
+   "group": "Forest"
+  },
+  {
+   "name": "Honeycomb_SevenCells",
+   "x": -4.0,
+   "y": 0,
+   "z": -0.1,
+   "scale": 0.8,
+   "yaw": 0,
+   "group": "Forest"
+  },
+  {
+   "name": "CreekPool",
+   "x": 3,
+   "y": 0,
+   "z": 1.8,
+   "scale": 1,
+   "yaw": 0,
+   "group": "Forest"
+  },
+  {
+   "name": "SilkGate",
+   "x": 0.6,
+   "y": 0,
+   "z": 3,
+   "scale": 1,
+   "yaw": 0,
+   "group": "Forest"
+  },
+  {
+   "name": "RottenLog",
+   "x": -1.6,
+   "y": 0,
+   "z": -2,
+   "scale": 1,
+   "yaw": 0,
+   "group": "Forest"
+  },
+  {
+   "name": "ResinSeep",
+   "x": 4.4,
+   "y": 0,
+   "z": -1,
+   "scale": 1,
+   "yaw": 0,
+   "group": "Forest"
+  },
+  {
+   "name": "BroadCanopy",
+   "x": 7.848,
+   "y": 0,
+   "z": 0.0,
+   "scale": 1.057,
+   "yaw": 0.0,
+   "group": "Canopy"
+  },
+  {
+   "name": "LeafLitter",
+   "x": 6.824,
+   "y": 0,
+   "z": -0.191,
+   "scale": 0.9,
+   "yaw": 162.32,
+   "group": "Forest floor"
+  },
+  {
+   "name": "BirdNestFern",
+   "x": 7.26,
+   "y": 0,
+   "z": 0.56,
+   "scale": 0.615,
+   "yaw": 126.79,
+   "group": "Forest floor"
+  },
+  {
+   "name": "ElephantEar",
+   "x": 7.843,
+   "y": 0,
+   "z": 0.982,
+   "scale": 0.708,
+   "yaw": 20.15,
+   "group": "Forest floor"
+  },
+  {
+   "name": "WildGinger",
+   "x": 8.013,
+   "y": 0,
+   "z": -0.595,
+   "scale": 1.125,
+   "yaw": 308.04,
+   "group": "Forest floor"
+  },
+  {
+   "name": "ElephantEar",
+   "x": 8.368,
+   "y": 0,
+   "z": -0.301,
+   "scale": 0.777,
+   "yaw": 46.9,
+   "group": "Forest floor"
+  },
+  {
+   "name": "CurtainLiana",
+   "x": 7.848,
+   "y": 1.5,
+   "z": 0.0,
+   "scale": 0.97,
+   "yaw": 0,
+   "group": "Canopy"
+  },
+  {
+   "name": "CecropiaCrown",
+   "x": -5.485,
+   "y": 0,
+   "z": 4.45,
+   "scale": 1.268,
+   "yaw": 132.0,
+   "group": "Canopy"
+  },
+  {
+   "name": "MossBoulder",
+   "x": -6.568,
+   "y": 0,
+   "z": 4.975,
+   "scale": 0.742,
+   "yaw": 61.23,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": -5.653,
+   "y": 0,
+   "z": 3.616,
+   "scale": 1.008,
+   "yaw": 234.62,
+   "group": "Forest floor"
+  },
+  {
+   "name": "SwordFern",
+   "x": -6.368,
+   "y": 0,
+   "z": 3.735,
+   "scale": 0.877,
+   "yaw": 275.7,
+   "group": "Forest floor"
+  },
+  {
+   "name": "ElephantEar",
+   "x": -4.728,
+   "y": 0,
+   "z": 4.571,
+   "scale": 0.81,
+   "yaw": 109.39,
+   "group": "Forest floor"
+  },
+  {
+   "name": "BirdNestFern",
+   "x": -5.701,
+   "y": 0,
+   "z": 5.057,
+   "scale": 0.836,
+   "yaw": 21.23,
+   "group": "Forest floor"
+  },
+  {
+   "name": "ElephantEar",
+   "x": -0.05,
+   "y": 0,
+   "z": -4.765,
+   "scale": 0.656,
+   "yaw": 86.61,
+   "group": "Forest floor"
+  },
+  {
+   "name": "BirdNestFern",
+   "x": 1.498,
+   "y": 0,
+   "z": -5.227,
+   "scale": 0.78,
+   "yaw": 138.95,
+   "group": "Forest floor"
+  },
+  {
+   "name": "WildGinger",
+   "x": 1.257,
+   "y": 0,
+   "z": -6.161,
+   "scale": 0.62,
+   "yaw": 276.54,
+   "group": "Forest floor"
+  },
+  {
+   "name": "BirdNestFern",
+   "x": 1.787,
+   "y": 0,
+   "z": -4.528,
+   "scale": 0.921,
+   "yaw": 197.14,
+   "group": "Forest floor"
+  },
+  {
+   "name": "BirdNestFern",
+   "x": 1.086,
+   "y": 0,
+   "z": -5.676,
+   "scale": 0.737,
+   "yaw": 17.12,
+   "group": "Forest floor"
+  },
+  {
+   "name": "BroadCanopy",
+   "x": 4.785,
+   "y": 0,
+   "z": 5.234,
+   "scale": 1.037,
+   "yaw": 396.0,
+   "group": "Canopy"
+  },
+  {
+   "name": "MossBoulder",
+   "x": 5.292,
+   "y": 0,
+   "z": 5.929,
+   "scale": 0.842,
+   "yaw": 234.65,
+   "group": "Forest floor"
+  },
+  {
+   "name": "MossBoulder",
+   "x": 3.958,
+   "y": 0,
+   "z": 6.225,
+   "scale": 0.723,
+   "yaw": 48.22,
+   "group": "Forest floor"
+  },
+  {
+   "name": "SwordFern",
+   "x": 5.924,
+   "y": 0,
+   "z": 5.554,
+   "scale": 1.2,
+   "yaw": 138.02,
+   "group": "Forest floor"
+  },
+  {
+   "name": "AmberCaps",
+   "x": 4.506,
+   "y": 0,
+   "z": 5.741,
+   "scale": 0.666,
+   "yaw": 148.41,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": 4.491,
+   "y": 0,
+   "z": 4.628,
+   "scale": 1.06,
+   "yaw": 124.71,
+   "group": "Forest floor"
+  },
+  {
+   "name": "CurtainLiana",
+   "x": 4.785,
+   "y": 1.5,
+   "z": 5.234,
+   "scale": 0.97,
+   "yaw": 0,
+   "group": "Canopy"
+  },
+  {
+   "name": "BambooBrake",
+   "x": -7.981,
+   "y": 0,
+   "z": -1.02,
+   "scale": 0.927,
+   "yaw": 528.0,
+   "group": "Canopy"
+  },
+  {
+   "name": "ElephantEar",
+   "x": -8.46,
+   "y": 0,
+   "z": -0.97,
+   "scale": 1.029,
+   "yaw": 97.05,
+   "group": "Forest floor"
+  },
+  {
+   "name": "MossBoulder",
+   "x": -9.014,
+   "y": 0,
+   "z": -0.829,
+   "scale": 0.895,
+   "yaw": 285.58,
+   "group": "Forest floor"
+  },
+  {
+   "name": "MossBoulder",
+   "x": -8.282,
+   "y": 0,
+   "z": -1.853,
+   "scale": 1.184,
+   "yaw": 305.75,
+   "group": "Forest floor"
+  },
+  {
+   "name": "ElephantEar",
+   "x": -7.504,
+   "y": 0,
+   "z": -1.091,
+   "scale": 1.064,
+   "yaw": 16.54,
+   "group": "Forest floor"
+  },
+  {
+   "name": "MossBoulder",
+   "x": -7.8,
+   "y": 0,
+   "z": -1.778,
+   "scale": 0.822,
+   "yaw": 291.57,
+   "group": "Forest floor"
+  },
+  {
+   "name": "WildGinger",
+   "x": 5.938,
+   "y": 0,
+   "z": -3.448,
+   "scale": 0.818,
+   "yaw": 289.12,
+   "group": "Forest floor"
+  },
+  {
+   "name": "MossBoulder",
+   "x": 6.561,
+   "y": 0,
+   "z": -2.736,
+   "scale": 0.82,
+   "yaw": 335.93,
+   "group": "Forest floor"
+  },
+  {
+   "name": "MossBoulder",
+   "x": 5.984,
+   "y": 0,
+   "z": -3.051,
+   "scale": 1.083,
+   "yaw": 160.76,
+   "group": "Forest floor"
+  },
+  {
+   "name": "AmberCaps",
+   "x": 7.339,
+   "y": 0,
+   "z": -3.666,
+   "scale": 1.047,
+   "yaw": 215.28,
+   "group": "Forest floor"
+  },
+  {
+   "name": "AmberCaps",
+   "x": 5.711,
+   "y": 0,
+   "z": -3.735,
+   "scale": 0.669,
+   "yaw": 149.08,
+   "group": "Forest floor"
+  },
+  {
+   "name": "ButtressFig",
+   "x": -2.322,
+   "y": 0,
+   "z": 6.07,
+   "scale": 1.073,
+   "yaw": 792.0,
+   "group": "Canopy"
+  },
+  {
+   "name": "WildGinger",
+   "x": -1.154,
+   "y": 0,
+   "z": 6.759,
+   "scale": 0.731,
+   "yaw": 254.28,
+   "group": "Forest floor"
+  },
+  {
+   "name": "MossBoulder",
+   "x": -3.201,
+   "y": 0,
+   "z": 5.494,
+   "scale": 1.115,
+   "yaw": 298.0,
+   "group": "Forest floor"
+  },
+  {
+   "name": "SwordFern",
+   "x": -2.854,
+   "y": 0,
+   "z": 6.467,
+   "scale": 0.901,
+   "yaw": 83.24,
+   "group": "Forest floor"
+  },
+  {
+   "name": "AmberCaps",
+   "x": -2.571,
+   "y": 0,
+   "z": 6.779,
+   "scale": 0.729,
+   "yaw": 54.63,
+   "group": "Forest floor"
+  },
+  {
+   "name": "ElephantEar",
+   "x": -1.27,
+   "y": 0,
+   "z": 5.461,
+   "scale": 0.926,
+   "yaw": 6.03,
+   "group": "Forest floor"
+  },
+  {
+   "name": "CurtainLiana",
+   "x": -2.322,
+   "y": 1.5,
+   "z": 6.07,
+   "scale": 0.97,
+   "yaw": 0,
+   "group": "Canopy"
+  },
+  {
+   "name": "MossBoulder",
+   "x": -2.489,
+   "y": 0,
+   "z": -5.436,
+   "scale": 0.705,
+   "yaw": 105.61,
+   "group": "Forest floor"
+  },
+  {
+   "name": "ElephantEar",
+   "x": -2.872,
+   "y": 0,
+   "z": -5.49,
+   "scale": 0.966,
+   "yaw": 268.52,
+   "group": "Forest floor"
+  },
+  {
+   "name": "BirdNestFern",
+   "x": -2.476,
+   "y": 0,
+   "z": -4.828,
+   "scale": 1.022,
+   "yaw": 116.6,
+   "group": "Forest floor"
+  },
+  {
+   "name": "ElephantEar",
+   "x": -2.569,
+   "y": 0,
+   "z": -4.448,
+   "scale": 1.175,
+   "yaw": 85.06,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": -4.758,
+   "y": 0,
+   "z": -5.131,
+   "scale": 1.102,
+   "yaw": 217.9,
+   "group": "Forest floor"
+  },
+  {
+   "name": "BroadCanopy",
+   "x": 7.645,
+   "y": 0,
+   "z": 1.803,
+   "scale": 1.299,
+   "yaw": 1056.0,
+   "group": "Canopy"
+  },
+  {
+   "name": "AmberCaps",
+   "x": 6.509,
+   "y": 0,
+   "z": 0.99,
+   "scale": 0.797,
+   "yaw": 94.92,
+   "group": "Forest floor"
+  },
+  {
+   "name": "BirdNestFern",
+   "x": 8.269,
+   "y": 0,
+   "z": 1.941,
+   "scale": 0.785,
+   "yaw": 23.43,
+   "group": "Forest floor"
+  },
+  {
+   "name": "WildGinger",
+   "x": 8.619,
+   "y": 0,
+   "z": 1.456,
+   "scale": 0.999,
+   "yaw": 106.22,
+   "group": "Forest floor"
+  },
+  {
+   "name": "WildGinger",
+   "x": 8.125,
+   "y": 0,
+   "z": 0.806,
+   "scale": 0.789,
+   "yaw": 42.14,
+   "group": "Forest floor"
+  },
+  {
+   "name": "WildGinger",
+   "x": 8.481,
+   "y": 0,
+   "z": 2.611,
+   "scale": 0.692,
+   "yaw": 11.69,
+   "group": "Forest floor"
+  },
+  {
+   "name": "ButtressFig",
+   "x": -7.116,
+   "y": 0,
+   "z": 2.572,
+   "scale": 1.128,
+   "yaw": 1188.0,
+   "group": "Canopy"
+  },
+  {
+   "name": "WildGinger",
+   "x": -6.787,
+   "y": 0,
+   "z": 3.528,
+   "scale": 0.791,
+   "yaw": 91.47,
+   "group": "Forest floor"
+  },
+  {
+   "name": "AmberCaps",
+   "x": -8.213,
+   "y": 0,
+   "z": 2.087,
+   "scale": 0.976,
+   "yaw": 345.62,
+   "group": "Forest floor"
+  },
+  {
+   "name": "SwordFern",
+   "x": -6.765,
+   "y": 0,
+   "z": 2.411,
+   "scale": 1.059,
+   "yaw": 7.13,
+   "group": "Forest floor"
+  },
+  {
+   "name": "WildGinger",
+   "x": -7.675,
+   "y": 0,
+   "z": 3.068,
+   "scale": 0.903,
+   "yaw": 312.34,
+   "group": "Forest floor"
+  },
+  {
+   "name": "WildGinger",
+   "x": -7.06,
+   "y": 0,
+   "z": 3.456,
+   "scale": 1.18,
+   "yaw": 185.62,
+   "group": "Forest floor"
+  },
+  {
+   "name": "CurtainLiana",
+   "x": -7.116,
+   "y": 1.5,
+   "z": 2.572,
+   "scale": 0.97,
+   "yaw": 0,
+   "group": "Canopy"
+  },
+  {
+   "name": "ElephantEar",
+   "x": 3.182,
+   "y": 0,
+   "z": -6.083,
+   "scale": 0.663,
+   "yaw": 229.13,
+   "group": "Forest floor"
+  },
+  {
+   "name": "AmberCaps",
+   "x": 3.463,
+   "y": 0,
+   "z": -5.707,
+   "scale": 1.041,
+   "yaw": 289.19,
+   "group": "Forest floor"
+  },
+  {
+   "name": "MossBoulder",
+   "x": 2.413,
+   "y": 0,
+   "z": -5.513,
+   "scale": 0.744,
+   "yaw": 341.01,
+   "group": "Forest floor"
+  },
+  {
+   "name": "BirdNestFern",
+   "x": 4.511,
+   "y": 0,
+   "z": -5.53,
+   "scale": 1.049,
+   "yaw": 198.51,
+   "group": "Forest floor"
+  },
+  {
+   "name": "WildGinger",
+   "x": 2.449,
+   "y": 0,
+   "z": -5.224,
+   "scale": 1.136,
+   "yaw": 137.21,
+   "group": "Forest floor"
+  },
+  {
+   "name": "ButtressFig",
+   "x": 2.399,
+   "y": 0,
+   "z": 6.193,
+   "scale": 1.079,
+   "yaw": 1452.0,
+   "group": "Canopy"
+  },
+  {
+   "name": "MossBoulder",
+   "x": 2.2,
+   "y": 0,
+   "z": 6.545,
+   "scale": 0.842,
+   "yaw": 110.81,
+   "group": "Forest floor"
+  },
+  {
+   "name": "MossBoulder",
+   "x": 2.912,
+   "y": 0,
+   "z": 6.969,
+   "scale": 1.066,
+   "yaw": 220.59,
+   "group": "Forest floor"
+  },
+  {
+   "name": "WildGinger",
+   "x": 2.189,
+   "y": 0,
+   "z": 5.703,
+   "scale": 0.725,
+   "yaw": 132.04,
+   "group": "Forest floor"
+  },
+  {
+   "name": "SwordFern",
+   "x": 2.44,
+   "y": 0,
+   "z": 6.837,
+   "scale": 1.139,
+   "yaw": 210.29,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": 2.309,
+   "y": 0,
+   "z": 6.242,
+   "scale": 0.639,
+   "yaw": 49.35,
+   "group": "Forest floor"
+  },
+  {
+   "name": "AmberCaps",
+   "x": -7.382,
+   "y": 0,
+   "z": -2.495,
+   "scale": 0.891,
+   "yaw": 160.13,
+   "group": "Forest floor"
+  },
+  {
+   "name": "AmberCaps",
+   "x": -7.622,
+   "y": 0,
+   "z": -3.906,
+   "scale": 0.818,
+   "yaw": 263.78,
+   "group": "Forest floor"
+  },
+  {
+   "name": "SwordFern",
+   "x": -6.786,
+   "y": 0,
+   "z": -2.744,
+   "scale": 0.845,
+   "yaw": 192.07,
+   "group": "Forest floor"
+  },
+  {
+   "name": "AmberCaps",
+   "x": -7.573,
+   "y": 0,
+   "z": -3.533,
+   "scale": 0.662,
+   "yaw": 197.04,
+   "group": "Forest floor"
+  },
+  {
+   "name": "WildGinger",
+   "x": -7.322,
+   "y": 0,
+   "z": -3.488,
+   "scale": 0.702,
+   "yaw": 214.3,
+   "group": "Forest floor"
+  },
+  {
+   "name": "BroadCanopy",
+   "x": 7.762,
+   "y": 0,
+   "z": -1.391,
+   "scale": 1.032,
+   "yaw": 1716.0,
+   "group": "Canopy"
+  },
+  {
+   "name": "MossBoulder",
+   "x": 8.49,
+   "y": 0,
+   "z": -1.4,
+   "scale": 1.056,
+   "yaw": 311.89,
+   "group": "Forest floor"
+  },
+  {
+   "name": "ElephantEar",
+   "x": 6.772,
+   "y": 0,
+   "z": -1.327,
+   "scale": 0.977,
+   "yaw": 219.22,
+   "group": "Forest floor"
+  },
+  {
+   "name": "MossBoulder",
+   "x": 7.684,
+   "y": 0,
+   "z": -0.598,
+   "scale": 0.725,
+   "yaw": 249.21,
+   "group": "Forest floor"
+  },
+  {
+   "name": "ElephantEar",
+   "x": 8.459,
+   "y": 0,
+   "z": -2.214,
+   "scale": 0.798,
+   "yaw": 25.14,
+   "group": "Forest floor"
+  },
+  {
+   "name": "BirdNestFern",
+   "x": 6.652,
+   "y": 0,
+   "z": -0.627,
+   "scale": 0.883,
+   "yaw": 119.28,
+   "group": "Forest floor"
+  },
+  {
+   "name": "BroadCanopy",
+   "x": -4.929,
+   "y": 0,
+   "z": 4.909,
+   "scale": 1.217,
+   "yaw": 1848.0,
+   "group": "Canopy"
+  },
+  {
+   "name": "MossBoulder",
+   "x": -6.035,
+   "y": 0,
+   "z": 4.932,
+   "scale": 1.07,
+   "yaw": 201.19,
+   "group": "Forest floor"
+  },
+  {
+   "name": "MossBoulder",
+   "x": -3.9,
+   "y": 0,
+   "z": 5.606,
+   "scale": 0.761,
+   "yaw": 121.34,
+   "group": "Forest floor"
+  },
+  {
+   "name": "SwordFern",
+   "x": -5.166,
+   "y": 0,
+   "z": 5.132,
+   "scale": 0.975,
+   "yaw": 178.43,
+   "group": "Forest floor"
+  },
+  {
+   "name": "AmberCaps",
+   "x": -4.411,
+   "y": 0,
+   "z": 4.873,
+   "scale": 1.107,
+   "yaw": 137.61,
+   "group": "Forest floor"
+  },
+  {
+   "name": "WildGinger",
+   "x": -3.841,
+   "y": 0,
+   "z": 5.696,
+   "scale": 0.895,
+   "yaw": 14.9,
+   "group": "Forest floor"
+  },
+  {
+   "name": "AmberCaps",
+   "x": 0.04,
+   "y": 0,
+   "z": -5.384,
+   "scale": 1.143,
+   "yaw": 8.89,
+   "group": "Forest floor"
+  },
+  {
+   "name": "BirdNestFern",
+   "x": -1.982,
+   "y": 0,
+   "z": -6.196,
+   "scale": 0.659,
+   "yaw": 6.58,
+   "group": "Forest floor"
+  },
+  {
+   "name": "WildGinger",
+   "x": -0.535,
+   "y": 0,
+   "z": -5.738,
+   "scale": 1.005,
+   "yaw": 344.84,
+   "group": "Forest floor"
+  },
+  {
+   "name": "WildGinger",
+   "x": -0.977,
+   "y": 0,
+   "z": -6.234,
+   "scale": 1.069,
+   "yaw": 36.75,
+   "group": "Forest floor"
+  },
+  {
+   "name": "AmberCaps",
+   "x": -0.002,
+   "y": 0,
+   "z": -6.329,
+   "scale": 1.021,
+   "yaw": 141.9,
+   "group": "Forest floor"
+  },
+  {
+   "name": "ButtressFig",
+   "x": 6.707,
+   "y": 0,
+   "z": 4.116,
+   "scale": 0.975,
+   "yaw": 2112.0,
+   "group": "Canopy"
+  },
+  {
+   "name": "AmberCaps",
+   "x": 6.083,
+   "y": 0,
+   "z": 5.081,
+   "scale": 1.088,
+   "yaw": 339.72,
+   "group": "Forest floor"
+  },
+  {
+   "name": "MossBoulder",
+   "x": 7.167,
+   "y": 0,
+   "z": 5.105,
+   "scale": 0.691,
+   "yaw": 70.11,
+   "group": "Forest floor"
+  },
+  {
+   "name": "SwordFern",
+   "x": 5.762,
+   "y": 0,
+   "z": 4.859,
+   "scale": 0.925,
+   "yaw": 168.54,
+   "group": "Forest floor"
+  },
+  {
+   "name": "WildGinger",
+   "x": 5.938,
+   "y": 0,
+   "z": 3.987,
+   "scale": 1.109,
+   "yaw": 148.06,
+   "group": "Forest floor"
+  },
+  {
+   "name": "ElephantEar",
+   "x": 5.527,
+   "y": 0,
+   "z": 4.652,
+   "scale": 1.133,
+   "yaw": 131.64,
+   "group": "Forest floor"
+  },
+  {
+   "name": "BroadCanopy",
+   "x": -8.672,
+   "y": 0,
+   "z": 0.217,
+   "scale": 0.93,
+   "yaw": 2244.0,
+   "group": "Canopy"
+  },
+  {
+   "name": "ElephantEar",
+   "x": -7.831,
+   "y": 0,
+   "z": 0.859,
+   "scale": 1.117,
+   "yaw": 148.49,
+   "group": "Forest floor"
+  },
+  {
+   "name": "WildGinger",
+   "x": -8.995,
+   "y": 0,
+   "z": -0.052,
+   "scale": 0.935,
+   "yaw": 241.84,
+   "group": "Forest floor"
+  },
+  {
+   "name": "WildGinger",
+   "x": -9.192,
+   "y": 0,
+   "z": 0.576,
+   "scale": 0.729,
+   "yaw": 288.78,
+   "group": "Forest floor"
+  },
+  {
+   "name": "SwordFern",
+   "x": -9.667,
+   "y": 0,
+   "z": 0.351,
+   "scale": 0.736,
+   "yaw": 139.55,
+   "group": "Forest floor"
+  },
+  {
+   "name": "ElephantEar",
+   "x": -9.819,
+   "y": 0,
+   "z": 0.086,
+   "scale": 0.846,
+   "yaw": 132.47,
+   "group": "Forest floor"
+  },
+  {
+   "name": "WildGinger",
+   "x": 6.664,
+   "y": 0,
+   "z": -5.198,
+   "scale": 0.91,
+   "yaw": 232.62,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": 6.93,
+   "y": 0,
+   "z": -3.793,
+   "scale": 0.666,
+   "yaw": 291.73,
+   "group": "Forest floor"
+  },
+  {
+   "name": "WildGinger",
+   "x": 6.802,
+   "y": 0,
+   "z": -3.961,
+   "scale": 1.107,
+   "yaw": 264.63,
+   "group": "Forest floor"
+  },
+  {
+   "name": "ElephantEar",
+   "x": 5.604,
+   "y": 0,
+   "z": -4.808,
+   "scale": 0.821,
+   "yaw": 332.72,
+   "group": "Forest floor"
+  },
+  {
+   "name": "SwordFern",
+   "x": 5.179,
+   "y": 0,
+   "z": -3.711,
+   "scale": 1.092,
+   "yaw": 23.84,
+   "group": "Forest floor"
+  },
+  {
+   "name": "BambooBrake",
+   "x": -0.386,
+   "y": 0,
+   "z": 5.748,
+   "scale": 1.153,
+   "yaw": 2508.0,
+   "group": "Canopy"
+  },
+  {
+   "name": "BirdNestFern",
+   "x": -0.108,
+   "y": 0,
+   "z": 4.807,
+   "scale": 1.018,
+   "yaw": 195.98,
+   "group": "Forest floor"
+  },
+  {
+   "name": "WildGinger",
+   "x": -1.44,
+   "y": 0,
+   "z": 5.482,
+   "scale": 0.871,
+   "yaw": 24.83,
+   "group": "Forest floor"
+  },
+  {
+   "name": "BirdNestFern",
+   "x": -1.232,
+   "y": 0,
+   "z": 6.448,
+   "scale": 0.996,
+   "yaw": 22.69,
+   "group": "Forest floor"
+  },
+  {
+   "name": "MossBoulder",
+   "x": 0.578,
+   "y": 0,
+   "z": 4.972,
+   "scale": 1.089,
+   "yaw": 157.95,
+   "group": "Forest floor"
+  },
+  {
+   "name": "MossBoulder",
+   "x": 0.709,
+   "y": 0,
+   "z": 6.257,
+   "scale": 0.917,
+   "yaw": 162.89,
+   "group": "Forest floor"
+  },
+  {
+   "name": "AmberCaps",
+   "x": -4.968,
+   "y": 0,
+   "z": -4.45,
+   "scale": 0.819,
+   "yaw": 211.75,
+   "group": "Forest floor"
+  },
+  {
+   "name": "WildGinger",
+   "x": -5.061,
+   "y": 0,
+   "z": -3.797,
+   "scale": 0.807,
+   "yaw": 145.4,
+   "group": "Forest floor"
+  },
+  {
+   "name": "WildGinger",
+   "x": -6.324,
+   "y": 0,
+   "z": -3.535,
+   "scale": 0.665,
+   "yaw": 213.64,
+   "group": "Forest floor"
+  },
+  {
+   "name": "WildGinger",
+   "x": -5.475,
+   "y": 0,
+   "z": -4.085,
+   "scale": 0.907,
+   "yaw": 68.97,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": -5.544,
+   "y": 0,
+   "z": -3.903,
+   "scale": 0.715,
+   "yaw": 221.77,
+   "group": "Forest floor"
+  },
+  {
+   "name": "BambooBrake",
+   "x": 7.38,
+   "y": 0,
+   "z": 0.825,
+   "scale": 1.234,
+   "yaw": 2772.0,
+   "group": "Canopy"
+  },
+  {
+   "name": "AmberCaps",
+   "x": 7.639,
+   "y": 0,
+   "z": 1.357,
+   "scale": 0.873,
+   "yaw": 282.78,
+   "group": "Forest floor"
+  },
+  {
+   "name": "WildGinger",
+   "x": 7.134,
+   "y": 0,
+   "z": 1.413,
+   "scale": 1.145,
+   "yaw": 143.01,
+   "group": "Forest floor"
+  },
+  {
+   "name": "WildGinger",
+   "x": 7.224,
+   "y": 0,
+   "z": 1.484,
+   "scale": 1.134,
+   "yaw": 214.68,
+   "group": "Forest floor"
+  },
+  {
+   "name": "WildGinger",
+   "x": 7.577,
+   "y": 0,
+   "z": 0.287,
+   "scale": 0.986,
+   "yaw": 170.23,
+   "group": "Forest floor"
+  },
+  {
+   "name": "WildGinger",
+   "x": 8.381,
+   "y": 0,
+   "z": -0.035,
+   "scale": 0.874,
+   "yaw": 267.38,
+   "group": "Forest floor"
+  },
+  {
+   "name": "CurtainLiana",
+   "x": 7.38,
+   "y": 1.5,
+   "z": 0.825,
+   "scale": 0.97,
+   "yaw": 0,
+   "group": "Canopy"
+  },
+  {
+   "name": "BambooBrake",
+   "x": -7.126,
+   "y": 0,
+   "z": 3.49,
+   "scale": 1.155,
+   "yaw": 2904.0,
+   "group": "Canopy"
+  },
+  {
+   "name": "SwordFern",
+   "x": -6.068,
+   "y": 0,
+   "z": 2.625,
+   "scale": 0.992,
+   "yaw": 230.29,
+   "group": "Forest floor"
+  },
+  {
+   "name": "MossBoulder",
+   "x": -8.27,
+   "y": 0,
+   "z": 3.411,
+   "scale": 0.628,
+   "yaw": 337.4,
+   "group": "Forest floor"
+  },
+  {
+   "name": "AmberCaps",
+   "x": -7.796,
+   "y": 0,
+   "z": 4.377,
+   "scale": 0.712,
+   "yaw": 24.8,
+   "group": "Forest floor"
+  },
+  {
+   "name": "BirdNestFern",
+   "x": -6.439,
+   "y": 0,
+   "z": 3.198,
+   "scale": 0.724,
+   "yaw": 260.26,
+   "group": "Forest floor"
+  },
+  {
+   "name": "SwordFern",
+   "x": -7.267,
+   "y": 0,
+   "z": 2.774,
+   "scale": 1.09,
+   "yaw": 341.27,
+   "group": "Forest floor"
+  },
+  {
+   "name": "SwordFern",
+   "x": 1.071,
+   "y": 0,
+   "z": -6.784,
+   "scale": 0.869,
+   "yaw": 130.97,
+   "group": "Forest floor"
+  },
+  {
+   "name": "AmberCaps",
+   "x": 1.744,
+   "y": 0,
+   "z": -6.487,
+   "scale": 0.638,
+   "yaw": 313.59,
+   "group": "Forest floor"
+  },
+  {
+   "name": "SwordFern",
+   "x": 1.639,
+   "y": 0,
+   "z": -6.975,
+   "scale": 1.09,
+   "yaw": 239.96,
+   "group": "Forest floor"
+  },
+  {
+   "name": "WildGinger",
+   "x": 1.969,
+   "y": 0,
+   "z": -5.2,
+   "scale": 0.691,
+   "yaw": 93.18,
+   "group": "Forest floor"
+  },
+  {
+   "name": "AmberCaps",
+   "x": 0.603,
+   "y": 0,
+   "z": -6.586,
+   "scale": 0.938,
+   "yaw": 297.48,
+   "group": "Forest floor"
+  },
+  {
+   "name": "ButtressFig",
+   "x": 4.449,
+   "y": 0,
+   "z": 5.011,
+   "scale": 1.168,
+   "yaw": 3168.0,
+   "group": "Canopy"
+  },
+  {
+   "name": "SwordFern",
+   "x": 3.522,
+   "y": 0,
+   "z": 5.45,
+   "scale": 0.915,
+   "yaw": 165.52,
+   "group": "Forest floor"
+  },
+  {
+   "name": "SwordFern",
+   "x": 3.866,
+   "y": 0,
+   "z": 5.962,
+   "scale": 1.115,
+   "yaw": 6.46,
+   "group": "Forest floor"
+  },
+  {
+   "name": "ElephantEar",
+   "x": 3.477,
+   "y": 0,
+   "z": 4.719,
+   "scale": 0.91,
+   "yaw": 158.35,
+   "group": "Forest floor"
+  },
+  {
+   "name": "BirdNestFern",
+   "x": 3.609,
+   "y": 0,
+   "z": 5.685,
+   "scale": 0.808,
+   "yaw": 82.07,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": 4.276,
+   "y": 0,
+   "z": 5.892,
+   "scale": 0.913,
+   "yaw": 197.52,
+   "group": "Forest floor"
+  },
+  {
+   "name": "CurtainLiana",
+   "x": 4.449,
+   "y": 1.5,
+   "z": 5.011,
+   "scale": 0.97,
+   "yaw": 0,
+   "group": "Canopy"
+  },
+  {
+   "name": "CecropiaCrown",
+   "x": -7.452,
+   "y": 0,
+   "z": -1.991,
+   "scale": 1.232,
+   "yaw": 3300.0,
+   "group": "Canopy"
+  },
+  {
+   "name": "MossBoulder",
+   "x": -7.76,
+   "y": 0,
+   "z": -2.96,
+   "scale": 1.196,
+   "yaw": 93.73,
+   "group": "Forest floor"
+  },
+  {
+   "name": "AmberCaps",
+   "x": -7.387,
+   "y": 0,
+   "z": -2.409,
+   "scale": 0.757,
+   "yaw": 356.18,
+   "group": "Forest floor"
+  },
+  {
+   "name": "BirdNestFern",
+   "x": -6.415,
+   "y": 0,
+   "z": -2.238,
+   "scale": 0.804,
+   "yaw": 238.4,
+   "group": "Forest floor"
+  },
+  {
+   "name": "ElephantEar",
+   "x": -7.405,
+   "y": 0,
+   "z": -2.808,
+   "scale": 0.753,
+   "yaw": 27.86,
+   "group": "Forest floor"
+  },
+  {
+   "name": "ElephantEar",
+   "x": -8.1,
+   "y": 0,
+   "z": -1.226,
+   "scale": 0.65,
+   "yaw": 323.49,
+   "group": "Forest floor"
+  },
+  {
+   "name": "CecropiaCrown",
+   "x": 7.8,
+   "y": 0,
+   "z": -2.314,
+   "scale": 0.984,
+   "yaw": 3432.0,
+   "group": "Canopy"
+  },
+  {
+   "name": "BirdNestFern",
+   "x": 7.961,
+   "y": 0,
+   "z": -2.666,
+   "scale": 0.645,
+   "yaw": 284.62,
+   "group": "Forest floor"
+  },
+  {
+   "name": "SwordFern",
+   "x": 8.242,
+   "y": 0,
+   "z": -2.761,
+   "scale": 0.871,
+   "yaw": 283.01,
+   "group": "Forest floor"
+  },
+  {
+   "name": "AmberCaps",
+   "x": 8.606,
+   "y": 0,
+   "z": -2.958,
+   "scale": 0.914,
+   "yaw": 284.12,
+   "group": "Forest floor"
+  },
+  {
+   "name": "AmberCaps",
+   "x": 8.037,
+   "y": 0,
+   "z": -2.115,
+   "scale": 0.923,
+   "yaw": 59.25,
+   "group": "Forest floor"
+  },
+  {
+   "name": "BirdNestFern",
+   "x": 7.528,
+   "y": 0,
+   "z": -2.183,
+   "scale": 0.638,
+   "yaw": 196.33,
+   "group": "Forest floor"
+  },
+  {
+   "name": "ButtressFig",
+   "x": -3.218,
+   "y": 0,
+   "z": 5.894,
+   "scale": 0.872,
+   "yaw": 3564.0,
+   "group": "Canopy"
+  },
+  {
+   "name": "WildGinger",
+   "x": -3.186,
+   "y": 0,
+   "z": 5.625,
+   "scale": 0.796,
+   "yaw": 114.98,
+   "group": "Forest floor"
+  },
+  {
+   "name": "MossBoulder",
+   "x": -2.873,
+   "y": 0,
+   "z": 5.528,
+   "scale": 1.003,
+   "yaw": 9.86,
+   "group": "Forest floor"
+  },
+  {
+   "name": "ElephantEar",
+   "x": -3.324,
+   "y": 0,
+   "z": 6.361,
+   "scale": 0.986,
+   "yaw": 267.05,
+   "group": "Forest floor"
+  },
+  {
+   "name": "ElephantEar",
+   "x": -2.922,
+   "y": 0,
+   "z": 5.715,
+   "scale": 1.006,
+   "yaw": 181.44,
+   "group": "Forest floor"
+  },
+  {
+   "name": "WildGinger",
+   "x": -3.338,
+   "y": 0,
+   "z": 5.906,
+   "scale": 0.749,
+   "yaw": 37.99,
+   "group": "Forest floor"
+  },
+  {
+   "name": "CurtainLiana",
+   "x": -3.218,
+   "y": 1.5,
+   "z": 5.894,
+   "scale": 0.97,
+   "yaw": 0,
+   "group": "Canopy"
+  },
+  {
+   "name": "AmberCaps",
+   "x": -2.144,
+   "y": 0,
+   "z": -5.499,
+   "scale": 0.716,
+   "yaw": 225.28,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": -3.93,
+   "y": 0,
+   "z": -6.357,
+   "scale": 1.095,
+   "yaw": 176.16,
+   "group": "Forest floor"
+  },
+  {
+   "name": "SwordFern",
+   "x": -2.924,
+   "y": 0,
+   "z": -6.895,
+   "scale": 0.723,
+   "yaw": 251.22,
+   "group": "Forest floor"
+  },
+  {
+   "name": "BirdNestFern",
+   "x": -2.052,
+   "y": 0,
+   "z": -7.019,
+   "scale": 0.993,
+   "yaw": 226.18,
+   "group": "Forest floor"
+  },
+  {
+   "name": "ElephantEar",
+   "x": -3.941,
+   "y": 0,
+   "z": -6.507,
+   "scale": 1.184,
+   "yaw": 20.97,
+   "group": "Forest floor"
+  },
+  {
+   "name": "OrchidNectar",
+   "x": 1.227,
+   "y": 0,
+   "z": -2.276,
+   "scale": 0.814,
+   "yaw": 152.61,
+   "group": "Resources"
+  },
+  {
+   "name": "OrchidNectar",
+   "x": 0.722,
+   "y": 0,
+   "z": -1.79,
+   "scale": 0.626,
+   "yaw": 313.8,
+   "group": "Resources"
+  },
+  {
+   "name": "OrchidNectar",
+   "x": 0.712,
+   "y": 0,
+   "z": -1.821,
+   "scale": 0.895,
+   "yaw": 154.52,
+   "group": "Resources"
+  },
+  {
+   "name": "Wildflower_Bloom",
+   "x": -1.693,
+   "y": 0,
+   "z": -1.792,
+   "scale": 0.744,
+   "yaw": 48.45,
+   "group": "Resources"
+  },
+  {
+   "name": "Wildflower_Bloom",
+   "x": -2.354,
+   "y": 0,
+   "z": -1.907,
+   "scale": 0.835,
+   "yaw": 67.49,
+   "group": "Resources"
+  },
+  {
+   "name": "Wildflower_Bloom",
+   "x": -1.991,
+   "y": 0,
+   "z": -1.81,
+   "scale": 0.755,
+   "yaw": 168.12,
+   "group": "Resources"
+  },
+  {
+   "name": "Pumpkin_Bloom",
+   "x": 1.288,
+   "y": 0,
+   "z": -3.574,
+   "scale": 0.677,
+   "yaw": 69.09,
+   "group": "Resources"
+  },
+  {
+   "name": "Pumpkin_Bloom",
+   "x": 1.436,
+   "y": 0,
+   "z": -3.557,
+   "scale": 0.668,
+   "yaw": 22.79,
+   "group": "Resources"
+  },
+  {
+   "name": "Pumpkin_Bloom",
+   "x": 1.179,
+   "y": 0,
+   "z": -3.946,
+   "scale": 0.854,
+   "yaw": 211.11,
+   "group": "Resources"
+  },
+  {
+   "name": "Longan_Bloom",
+   "x": -4.714,
+   "y": 0,
+   "z": 2.739,
+   "scale": 0.736,
+   "yaw": 222.87,
+   "group": "Resources"
+  },
+  {
+   "name": "Longan_Bloom",
+   "x": -4.504,
+   "y": 0,
+   "z": 3.426,
+   "scale": 0.692,
+   "yaw": 357.83,
+   "group": "Resources"
+  },
+  {
+   "name": "Longan_Bloom",
+   "x": -4.709,
+   "y": 0,
+   "z": 2.594,
+   "scale": 0.737,
+   "yaw": 247.83,
+   "group": "Resources"
+  },
+  {
+   "name": "Lychee_Bloom",
+   "x": 2.79,
+   "y": 0,
+   "z": 4.551,
+   "scale": 0.681,
+   "yaw": 29.83,
+   "group": "Resources"
+  },
+  {
+   "name": "Lychee_Bloom",
+   "x": 3.387,
+   "y": 0,
+   "z": 4.275,
+   "scale": 0.675,
+   "yaw": 75.1,
+   "group": "Resources"
+  },
+  {
+   "name": "Lychee_Bloom",
+   "x": 3.408,
+   "y": 0,
+   "z": 4.654,
+   "scale": 0.74,
+   "yaw": 56.32,
+   "group": "Resources"
+  },
+  {
+   "name": "Pomelo_Bloom",
+   "x": 5.11,
+   "y": 0,
+   "z": -2.929,
+   "scale": 0.896,
+   "yaw": 191.96,
+   "group": "Resources"
+  },
+  {
+   "name": "Pomelo_Bloom",
+   "x": 5.131,
+   "y": 0,
+   "z": -2.755,
+   "scale": 0.662,
+   "yaw": 261.65,
+   "group": "Resources"
+  },
+  {
+   "name": "Pomelo_Bloom",
+   "x": 5.273,
+   "y": 0,
+   "z": -3.039,
+   "scale": 0.641,
+   "yaw": 188.85,
+   "group": "Resources"
+  },
+  {
+   "name": "DewCup",
+   "x": 3.364,
+   "y": 0,
+   "z": -0.231,
+   "scale": 0.818,
+   "yaw": 248.66,
+   "group": "Resources"
+  },
+  {
+   "name": "DewCup",
+   "x": 2.617,
+   "y": 0,
+   "z": 0.074,
+   "scale": 0.911,
+   "yaw": 4.63,
+   "group": "Resources"
+  },
+  {
+   "name": "DewCup",
+   "x": 3.082,
+   "y": 0,
+   "z": -0.051,
+   "scale": 0.812,
+   "yaw": 279.96,
+   "group": "Resources"
+  },
+  {
+   "name": "BracketFungi",
+   "x": -1.883,
+   "y": 0,
+   "z": -2.757,
+   "scale": 0.925,
+   "yaw": 79.93,
+   "group": "Resources"
+  },
+  {
+   "name": "BracketFungi",
+   "x": -2.271,
+   "y": 0,
+   "z": -2.824,
+   "scale": 0.682,
+   "yaw": 124.01,
+   "group": "Resources"
+  },
+  {
+   "name": "BracketFungi",
+   "x": -1.555,
+   "y": 0,
+   "z": -2.335,
+   "scale": 0.853,
+   "yaw": 36.09,
+   "group": "Resources"
+  },
+  {
+   "name": "TwiningVine",
+   "x": -4.887,
+   "y": 0,
+   "z": 1.333,
+   "scale": 0.724,
+   "yaw": 208.75,
+   "group": "Resources"
+  },
+  {
+   "name": "TwiningVine",
+   "x": -4.872,
+   "y": 0,
+   "z": 0.831,
+   "scale": 0.718,
+   "yaw": 154.18,
+   "group": "Resources"
+  },
+  {
+   "name": "TwiningVine",
+   "x": -4.393,
+   "y": 0,
+   "z": 1.412,
+   "scale": 0.812,
+   "yaw": 160.9,
+   "group": "Resources"
+  },
+  {
+   "name": "Bee_Worker",
+   "x": -2,
+   "y": 0.9,
+   "z": 0.15,
+   "scale": 0.41,
+   "yaw": -3.61,
+   "group": "Fauna"
+  },
+  {
+   "name": "Bee_Worker",
+   "x": -0.8,
+   "y": 0.8,
+   "z": -1.2,
+   "scale": 0.39,
+   "yaw": 1.56,
+   "group": "Fauna"
+  },
+  {
+   "name": "Bee_Scout",
+   "x": 0.2,
+   "y": 1.2,
+   "z": -0.3,
+   "scale": 0.4,
+   "yaw": 0.95,
+   "group": "Fauna"
+  },
+  {
+   "name": "Bee_Guard",
+   "x": -3,
+   "y": 1,
+   "z": -0.25,
+   "scale": 0.43,
+   "yaw": -31.39,
+   "group": "Fauna"
+  },
+  {
+   "name": "Bee_Queen",
+   "x": -4,
+   "y": 1.15,
+   "z": 0.4,
+   "scale": 0.42,
+   "yaw": 32.27,
+   "group": "Fauna"
+  },
+  {
+   "name": "Ladybird",
+   "x": 1.2,
+   "y": 0.1,
+   "z": -2,
+   "scale": 0.63,
+   "yaw": -13.72,
+   "group": "Fauna"
+  },
+  {
+   "name": "OrchidMantis",
+   "x": 1.7,
+   "y": 0.25,
+   "z": -2.55,
+   "scale": 0.78,
+   "yaw": -25.91,
+   "group": "Fauna"
+  },
+  {
+   "name": "EmeraldDragonfly",
+   "x": 3,
+   "y": 1.2,
+   "z": 1.7,
+   "scale": 0.73,
+   "yaw": 19.61,
+   "group": "Fauna"
+  },
+  {
+   "name": "LanternFirefly",
+   "x": 2.2,
+   "y": 0.67,
+   "z": 3.7,
+   "scale": 0.52,
+   "yaw": -2.7,
+   "group": "Fauna"
+  },
+  {
+   "name": "LeafKatydid",
+   "x": 4,
+   "y": 0.15,
+   "z": -0.8,
+   "scale": 0.58,
+   "yaw": -27.77,
+   "group": "Fauna"
+  },
+  {
+   "name": "ForestCicada",
+   "x": -4.8,
+   "y": 1.6,
+   "z": 1.1,
+   "scale": 0.66,
+   "yaw": 0.36,
+   "group": "Fauna"
+  },
+  {
+   "name": "WaxBorer",
+   "x": -3.5,
+   "y": 0.03,
+   "z": 0.15,
+   "scale": 0.58,
+   "yaw": -38.42,
+   "group": "Fauna"
+  },
+  {
+   "name": "StickInsect",
+   "x": -0.8,
+   "y": 0.3,
+   "z": -2,
+   "scale": 0.65,
+   "yaw": -6.15,
+   "group": "Fauna"
+  },
+  {
+   "name": "RivalForager",
+   "x": 3.4,
+   "y": 0.9,
+   "z": 4.1,
+   "scale": 0.52,
+   "yaw": 14.06,
+   "group": "Fauna"
+  },
+  {
+   "name": "RivalSentinel",
+   "x": 4,
+   "y": 0.9,
+   "z": 4,
+   "scale": 0.58,
+   "yaw": 12.13,
+   "group": "Fauna"
+  },
+  {
+   "name": "Swallowtail",
+   "x": -0.1,
+   "y": 1.3,
+   "z": -2.7,
+   "scale": 0.79,
+   "yaw": -17.02,
+   "group": "Fauna"
+  },
+  {
+   "name": "Spider_Ambusher",
+   "x": 0.6,
+   "y": 0.09,
+   "z": 3,
+   "scale": 0.4,
+   "yaw": -23.86,
+   "group": "Fauna"
+  },
+  {
+   "name": "Ant_Raider",
+   "x": -3,
+   "y": 0.03,
+   "z": -1.6,
+   "scale": 0.39,
+   "yaw": -3.45,
+   "group": "Fauna"
+  },
+  {
+   "name": "Hornet_Hunter",
+   "x": 3.5,
+   "y": 1.7,
+   "z": 3,
+   "scale": 0.44,
+   "yaw": 26.21,
+   "group": "Fauna"
+  },
+  {
+   "name": "MossBoulder",
+   "x": 0.233,
+   "y": 0,
+   "z": 4.471,
+   "scale": 0.75,
+   "yaw": 309.57,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": 1.972,
+   "y": 0,
+   "z": -1.634,
+   "scale": 0.675,
+   "yaw": 110.49,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": -5.26,
+   "y": 0,
+   "z": 4.026,
+   "scale": 0.814,
+   "yaw": 232.81,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": -5.769,
+   "y": 0,
+   "z": 1.352,
+   "scale": 0.724,
+   "yaw": 182.97,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": -0.796,
+   "y": 0,
+   "z": 1.928,
+   "scale": 0.723,
+   "yaw": 289.1,
+   "group": "Forest floor"
+  },
+  {
+   "name": "MossBoulder",
+   "x": 6.948,
+   "y": 0,
+   "z": 0.911,
+   "scale": 0.447,
+   "yaw": 251.95,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": -1.806,
+   "y": 0,
+   "z": -3.755,
+   "scale": 0.524,
+   "yaw": 56.29,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": 3.551,
+   "y": 0,
+   "z": -2.588,
+   "scale": 0.543,
+   "yaw": 289.29,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": 4.179,
+   "y": 0,
+   "z": 4.533,
+   "scale": 0.806,
+   "yaw": 94.98,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": -7.676,
+   "y": 0,
+   "z": -1.363,
+   "scale": 0.632,
+   "yaw": 338.46,
+   "group": "Forest floor"
+  },
+  {
+   "name": "MossBoulder",
+   "x": -4.95,
+   "y": 0,
+   "z": -1.006,
+   "scale": 0.644,
+   "yaw": 164.28,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": -4.083,
+   "y": 0,
+   "z": 0.481,
+   "scale": 0.41,
+   "yaw": 179.02,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": -0.156,
+   "y": 0,
+   "z": 3.923,
+   "scale": 0.433,
+   "yaw": 27.2,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": 3.963,
+   "y": 0,
+   "z": 4.458,
+   "scale": 0.513,
+   "yaw": 204.01,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": 5.867,
+   "y": 0,
+   "z": 0.621,
+   "scale": 0.496,
+   "yaw": 328.91,
+   "group": "Forest floor"
+  },
+  {
+   "name": "MossBoulder",
+   "x": -5.949,
+   "y": 0,
+   "z": -3.124,
+   "scale": 0.716,
+   "yaw": 236.38,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": 7.499,
+   "y": 0,
+   "z": -5.489,
+   "scale": 0.478,
+   "yaw": 60.59,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": -2.074,
+   "y": 0,
+   "z": -1.444,
+   "scale": 0.618,
+   "yaw": 201.03,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": 0.308,
+   "y": 0,
+   "z": 3.916,
+   "scale": 0.756,
+   "yaw": 11.02,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": -1.767,
+   "y": 0,
+   "z": 0.665,
+   "scale": 0.443,
+   "yaw": 199.66,
+   "group": "Forest floor"
+  },
+  {
+   "name": "MossBoulder",
+   "x": -2.624,
+   "y": 0,
+   "z": -4.093,
+   "scale": 0.618,
+   "yaw": 202.29,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": -7.48,
+   "y": 0,
+   "z": -4.35,
+   "scale": 0.448,
+   "yaw": 136.26,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": 0.758,
+   "y": 0,
+   "z": 2.438,
+   "scale": 0.524,
+   "yaw": 144.53,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": -4.05,
+   "y": 0,
+   "z": 3.712,
+   "scale": 0.399,
+   "yaw": 86.05,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": -3.902,
+   "y": 0,
+   "z": 1.543,
+   "scale": 0.626,
+   "yaw": 33.56,
+   "group": "Forest floor"
+  },
+  {
+   "name": "MossBoulder",
+   "x": 6.891,
+   "y": 0,
+   "z": 3.05,
+   "scale": 0.699,
+   "yaw": 263.28,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": -4.999,
+   "y": 0,
+   "z": 0.382,
+   "scale": 0.724,
+   "yaw": 238.81,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": 5.247,
+   "y": 0,
+   "z": -0.68,
+   "scale": 0.624,
+   "yaw": 77.35,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": 1.806,
+   "y": 0,
+   "z": -2.791,
+   "scale": 0.574,
+   "yaw": 129.1,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": 4.662,
+   "y": 0,
+   "z": 0.189,
+   "scale": 0.731,
+   "yaw": 246.99,
+   "group": "Forest floor"
+  },
+  {
+   "name": "MossBoulder",
+   "x": 3.577,
+   "y": 0,
+   "z": 3.307,
+   "scale": 0.413,
+   "yaw": 202.1,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": 4.68,
+   "y": 0,
+   "z": -0.296,
+   "scale": 0.791,
+   "yaw": 253.18,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": -3.513,
+   "y": 0,
+   "z": -4.687,
+   "scale": 0.54,
+   "yaw": 275.76,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": -5.309,
+   "y": 0,
+   "z": -1.753,
+   "scale": 0.488,
+   "yaw": 347.81,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": -5.988,
+   "y": 0,
+   "z": 2.529,
+   "scale": 0.397,
+   "yaw": 117.33,
+   "group": "Forest floor"
+  },
+  {
+   "name": "MossBoulder",
+   "x": 7.415,
+   "y": 0,
+   "z": 2.545,
+   "scale": 0.655,
+   "yaw": 259.85,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": 6.954,
+   "y": 0,
+   "z": 2.433,
+   "scale": 0.808,
+   "yaw": 340.36,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": -5.966,
+   "y": 0,
+   "z": 3.697,
+   "scale": 0.778,
+   "yaw": 15.42,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": 2.09,
+   "y": 0,
+   "z": 3.667,
+   "scale": 0.421,
+   "yaw": 278.47,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": 4.879,
+   "y": 0,
+   "z": 4.13,
+   "scale": 0.732,
+   "yaw": 100.82,
+   "group": "Forest floor"
+  },
+  {
+   "name": "MossBoulder",
+   "x": -7.357,
+   "y": 0,
+   "z": 1.866,
+   "scale": 0.444,
+   "yaw": 286.76,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": 0.75,
+   "y": 0,
+   "z": -2.842,
+   "scale": 0.675,
+   "yaw": 158.29,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": 1.868,
+   "y": 0,
+   "z": -4.113,
+   "scale": 0.623,
+   "yaw": 260.48,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": 4.677,
+   "y": 0,
+   "z": 0.523,
+   "scale": 0.729,
+   "yaw": 114.05,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": -1.142,
+   "y": 0,
+   "z": 2.066,
+   "scale": 0.518,
+   "yaw": 26.96,
+   "group": "Forest floor"
+  },
+  {
+   "name": "MossBoulder",
+   "x": 3.946,
+   "y": 0,
+   "z": -2.719,
+   "scale": 0.479,
+   "yaw": 21.4,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": 1.304,
+   "y": 0,
+   "z": 3.947,
+   "scale": 0.451,
+   "yaw": 184.81,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": -3.511,
+   "y": 0,
+   "z": -3.12,
+   "scale": 0.687,
+   "yaw": 149.44,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": 5.752,
+   "y": 0,
+   "z": -3.573,
+   "scale": 0.667,
+   "yaw": 32.5,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": 6.041,
+   "y": 0,
+   "z": -1.35,
+   "scale": 0.482,
+   "yaw": 158.42,
+   "group": "Forest floor"
+  },
+  {
+   "name": "MossBoulder",
+   "x": -3.179,
+   "y": 0,
+   "z": -0.918,
+   "scale": 0.591,
+   "yaw": 129.07,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": 0.357,
+   "y": 0,
+   "z": -0.217,
+   "scale": 0.554,
+   "yaw": 177.83,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": 0.528,
+   "y": 0,
+   "z": -5.441,
+   "scale": 0.693,
+   "yaw": 210.87,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": -4.694,
+   "y": 0,
+   "z": -0.744,
+   "scale": 0.783,
+   "yaw": 109.38,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": 0.374,
+   "y": 0,
+   "z": 0.346,
+   "scale": 0.457,
+   "yaw": 191.89,
+   "group": "Forest floor"
+  },
+  {
+   "name": "MossBoulder",
+   "x": 3.058,
+   "y": 0,
+   "z": -1.961,
+   "scale": 0.79,
+   "yaw": 308.29,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": -3.845,
+   "y": 0,
+   "z": -0.506,
+   "scale": 0.45,
+   "yaw": 352.45,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": -5.09,
+   "y": 0,
+   "z": 2.062,
+   "scale": 0.549,
+   "yaw": 181.33,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": -4.032,
+   "y": 0,
+   "z": 3.212,
+   "scale": 0.646,
+   "yaw": 320.15,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": -0.187,
+   "y": 0,
+   "z": -1.729,
+   "scale": 0.741,
+   "yaw": 344.8,
+   "group": "Forest floor"
+  },
+  {
+   "name": "MossBoulder",
+   "x": 1.167,
+   "y": 0,
+   "z": -1.225,
+   "scale": 0.478,
+   "yaw": 202.37,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": -1.495,
+   "y": 0,
+   "z": 0.524,
+   "scale": 0.754,
+   "yaw": 236.45,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": 0.278,
+   "y": 0,
+   "z": -3.65,
+   "scale": 0.517,
+   "yaw": 28.38,
+   "group": "Forest floor"
+  },
+  {
+   "name": "LeafLitter",
+   "x": -7.824,
+   "y": 0,
+   "z": 1.335,
+   "scale": 0.418,
+   "yaw": 195.95,
+   "group": "Forest floor"
+  }
+ ]
+}

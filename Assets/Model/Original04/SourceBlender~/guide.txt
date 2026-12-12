@@ -1,0 +1,5 @@
+VƯƠNG QUỐC MÙA HOA — ONG THỢ VÀ ONG CHÚA
+Worker: mẫu ong thợ mang phấn màu cam đất. Ba clip Hover, Land và Takeoff_Loaded.
+Queen: ong chúa có bụng dài thuôn, vằn nâu hổ phách, chân sau không mang phấn. Ba clip Hive_Idle, Land và Takeoff. Tổ sáp ở file Blender phục vụ xem mẫu. FBX chỉ chứa nhân vật và bộ xương.
+
+Mở file .blend và nhấn Space để xem các clip trên timeline. Trong Unity, chép từng thư mục FBX và Textures tương ứng vào Assets, chọn Rig / Generic. Có thể bỏ file .blend ra ngoài Assets. Dùng Loop Time cho Hover hoặc Hive_Idle. Nếu cánh hiện đục, đặt vật liệu Wing membrane sang Transparent trong URP hoặc Fade trong Built-in, alpha 0,31. Hình học và texture phục vụ duyệt cận cảnh. Hai mẫu dùng chung đơn vị dựng; chỉnh tỷ lệ hai prefab bằng cùng một hệ số để giữ kích thước tương đối.

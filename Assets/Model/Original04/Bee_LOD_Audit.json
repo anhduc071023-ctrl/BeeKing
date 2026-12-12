@@ -1,0 +1,50 @@
+[
+  {
+    "role": "Guard",
+    "LOD0": 23206,
+    "clips": [
+      "Guard_Stance",
+      "Escort",
+      "Shield"
+    ],
+    "source_sha256": "0331604122794805a7a87fa7e96491aeeb39d72e356dffe05c5ce6d626fe6e2b",
+    "LOD1": 14086,
+    "LOD2": 10566
+  },
+  {
+    "role": "Queen",
+    "LOD0": 19246,
+    "clips": [
+      "Hive_Idle",
+      "Land",
+      "Takeoff"
+    ],
+    "source_sha256": "b865116659c6d0bcb1ffddf636dffcc3b6fd7e88f08c89fce0ef7be49fac61aa",
+    "LOD1": 10126,
+    "LOD2": 6606
+  },
+  {
+    "role": "Scout",
+    "LOD0": 19630,
+    "clips": [
+      "Cruise",
+      "Survey",
+      "Return"
+    ],
+    "source_sha256": "ddcb625f0664ab92505d5d2eeed8581776931d670a57017046bbef219001a249",
+    "LOD1": 10510,
+    "LOD2": 6990
+  },
+  {
+    "role": "Worker",
+    "LOD0": 29794,
+    "clips": [
+      "Hover",
+      "Land",
+      "Takeoff_Loaded"
+    ],
+    "source_sha256": "226e4dc17e9d78f960d4ecef08daca800437ca7748e3f9c8d05b5570f3ada21e",
+    "LOD1": 11812,
+    "LOD2": 7374
+  }
+]

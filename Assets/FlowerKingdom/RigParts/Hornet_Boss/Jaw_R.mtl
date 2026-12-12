@@ -1,0 +1,8 @@
+newmtl rust
+Kd 0.6118 0.3961 0.2275
+d 1.000
+
+newmtl hornetCoat
+Kd 0.1373 0.1098 0.0941
+d 1.000
+

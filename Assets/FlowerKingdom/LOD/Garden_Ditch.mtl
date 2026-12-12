@@ -1,0 +1,16 @@
+newmtl green
+Kd 0.2588 0.3765 0.2353
+d 1.000
+
+newmtl water
+Kd 0.3294 0.4863 0.4667
+d 0.720
+
+newmtl soil
+Kd 0.4314 0.3451 0.2588
+d 1.000
+
+newmtl stone
+Kd 0.5373 0.5216 0.4706
+d 1.000
+

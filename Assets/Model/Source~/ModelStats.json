@@ -1,0 +1,188 @@
+[
+  {
+    "name": "ButtressFig",
+    "category": "Canopy",
+    "triangles": 3804,
+    "importedTriangles": 3804
+  },
+  {
+    "name": "BroadCanopy",
+    "category": "Canopy",
+    "triangles": 3804,
+    "importedTriangles": 3804
+  },
+  {
+    "name": "CecropiaCrown",
+    "category": "Canopy",
+    "triangles": 9732,
+    "importedTriangles": 9732
+  },
+  {
+    "name": "BirdNestFern",
+    "category": "Understory",
+    "triangles": 924,
+    "importedTriangles": 924
+  },
+  {
+    "name": "SwordFern",
+    "category": "Understory",
+    "triangles": 15730,
+    "importedTriangles": 15730
+  },
+  {
+    "name": "ElephantEar",
+    "category": "Understory",
+    "triangles": 784,
+    "importedTriangles": 784
+  },
+  {
+    "name": "WildGinger",
+    "category": "Understory",
+    "triangles": 2064,
+    "importedTriangles": 2064
+  },
+  {
+    "name": "BambooBrake",
+    "category": "Understory",
+    "triangles": 10704,
+    "importedTriangles": 10704
+  },
+  {
+    "name": "CurtainLiana",
+    "category": "Understory",
+    "triangles": 2800,
+    "importedTriangles": 2800
+  },
+  {
+    "name": "TwiningVine",
+    "category": "Understory",
+    "triangles": 3380,
+    "importedTriangles": 3380
+  },
+  {
+    "name": "LeafLitter",
+    "category": "Understory",
+    "triangles": 2352,
+    "importedTriangles": 2352
+  },
+  {
+    "name": "MossBoulder",
+    "category": "Understory",
+    "triangles": 672,
+    "importedTriangles": 672
+  },
+  {
+    "name": "RottenLog",
+    "category": "Understory",
+    "triangles": 1252,
+    "importedTriangles": 1252
+  },
+  {
+    "name": "BracketFungi",
+    "category": "Understory",
+    "triangles": 2332,
+    "importedTriangles": 2332
+  },
+  {
+    "name": "AmberCaps",
+    "category": "Understory",
+    "triangles": 2528,
+    "importedTriangles": 2528
+  },
+  {
+    "name": "CreekPool",
+    "category": "Understory",
+    "triangles": 1836,
+    "importedTriangles": 1836
+  },
+  {
+    "name": "DewCup",
+    "category": "Understory",
+    "triangles": 768,
+    "importedTriangles": 768
+  },
+  {
+    "name": "ResinSeep",
+    "category": "Understory",
+    "triangles": 1196,
+    "importedTriangles": 1196
+  },
+  {
+    "name": "SilkGate",
+    "category": "Understory",
+    "triangles": 712,
+    "importedTriangles": 712
+  },
+  {
+    "name": "OrchidNectar",
+    "category": "Understory",
+    "triangles": 3040,
+    "importedTriangles": 3040
+  },
+  {
+    "name": "OrchidMantis",
+    "category": "Fauna",
+    "triangles": 1748,
+    "importedTriangles": 1748
+  },
+  {
+    "name": "Swallowtail",
+    "category": "Fauna",
+    "triangles": 4024,
+    "importedTriangles": 4024
+  },
+  {
+    "name": "EmeraldDragonfly",
+    "category": "Fauna",
+    "triangles": 2392,
+    "importedTriangles": 2392
+  },
+  {
+    "name": "Ladybird",
+    "category": "Fauna",
+    "triangles": 2260,
+    "importedTriangles": 2260
+  },
+  {
+    "name": "LanternFirefly",
+    "category": "Fauna",
+    "triangles": 1312,
+    "importedTriangles": 1312
+  },
+  {
+    "name": "LeafKatydid",
+    "category": "Fauna",
+    "triangles": 1288,
+    "importedTriangles": 1288
+  },
+  {
+    "name": "WaxBorer",
+    "category": "Fauna",
+    "triangles": 3264,
+    "importedTriangles": 3264
+  },
+  {
+    "name": "ForestCicada",
+    "category": "Fauna",
+    "triangles": 1168,
+    "importedTriangles": 1168
+  },
+  {
+    "name": "StickInsect",
+    "category": "Fauna",
+    "triangles": 792,
+    "importedTriangles": 792
+  },
+  {
+    "name": "RivalForager",
+    "category": "Fauna",
+    "triangles": 2176,
+    "importedTriangles": 2176
+  },
+  {
+    "name": "RivalSentinel",
+    "category": "Fauna",
+    "triangles": 2264,
+    "importedTriangles": 2264
+  }
+]

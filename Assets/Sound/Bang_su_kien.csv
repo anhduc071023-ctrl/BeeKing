@@ -1,0 +1,153 @@
+﻿event,category,trigger,file,loop,seconds,channels,format
+UI_Tap,UI,"Chạm chọn thẻ, bãi hoa hoặc ô tổ",ColonyAudio/UI/UI_Tap_01,False,0.18,1,wav
+UI_Tap,UI,"Chạm chọn thẻ, bãi hoa hoặc ô tổ",ColonyAudio/UI/UI_Tap_02,False,0.18,1,wav
+UI_Tap,UI,"Chạm chọn thẻ, bãi hoa hoặc ô tổ",ColonyAudio/UI/UI_Tap_03,False,0.18,1,wav
+UI_Confirm,UI,Xác nhận lệnh hợp lệ,ColonyAudio/UI/UI_Confirm_01,False,0.645,1,wav
+UI_Back,UI,Đóng thẻ hoặc quay lại,ColonyAudio/UI/UI_Back_01,False,0.275,1,wav
+UI_Invalid,UI,Thiếu tài nguyên hoặc thả sai đích,ColonyAudio/UI/UI_Invalid_01,False,0.37,1,wav
+UI_Adjust,UI,Điều chỉnh số ong theo từng bước,ColonyAudio/UI/UI_Adjust_01,False,0.18,1,wav
+UI_Adjust,UI,Điều chỉnh số ong theo từng bước,ColonyAudio/UI/UI_Adjust_02,False,0.18,1,wav
+UI_Pause,UI,Mở menu tạm dừng,ColonyAudio/UI/UI_Pause_01,False,0.645,1,wav
+UI_Resume,UI,Tiếp tục phiên chơi,ColonyAudio/UI/UI_Resume_01,False,0.645,1,wav
+UI_Reward,UI,Nhận thưởng lần đầu,ColonyAudio/UI/UI_Reward_01,False,0.985,1,wav
+UI_Home,UI,"Chạm Nhà, camera trở về tổ",ColonyAudio/UI/UI_Home_01,False,0.37,1,wav
+Takeoff,Flight,Đội rời điểm đáp,ColonyAudio/Flight/Takeoff_01,False,0.56,1,wav
+Takeoff,Flight,Đội rời điểm đáp,ColonyAudio/Flight/Takeoff_02,False,0.56,1,wav
+Takeoff,Flight,Đội rời điểm đáp,ColonyAudio/Flight/Takeoff_03,False,0.56,1,wav
+Land,Flight,Chân chạm mặt hoa hoặc sáp,ColonyAudio/Flight/Land_01,False,0.56,1,wav
+Land,Flight,Chân chạm mặt hoa hoặc sáp,ColonyAudio/Flight/Land_02,False,0.56,1,wav
+Land,Flight,Chân chạm mặt hoa hoặc sáp,ColonyAudio/Flight/Land_03,False,0.56,1,wav
+Turn,Flight,Đổi hướng trên đường bay,ColonyAudio/Flight/Turn_01,False,0.56,1,wav
+Turn,Flight,Đổi hướng trên đường bay,ColonyAudio/Flight/Turn_02,False,0.56,1,wav
+WaxFootsteps,Flight,Chân ong bước trên sáp,ColonyAudio/Flight/WaxFootsteps_01,False,0.375,1,wav
+WaxFootsteps,Flight,Chân ong bước trên sáp,ColonyAudio/Flight/WaxFootsteps_02,False,0.375,1,wav
+WaxFootsteps,Flight,Chân ong bước trên sáp,ColonyAudio/Flight/WaxFootsteps_03,False,0.375,1,wav
+Dispatch,Flight,Xuất phát với đội hình đã chọn,ColonyAudio/Flight/Dispatch_01,False,0.74,1,wav
+ScoutReveal,Flight,Dò xong một nút sau thời gian khảo sát,ColonyAudio/Flight/ScoutReveal_01,False,0.74,1,wav
+Waypoint,Flight,Lụa đặt điểm rẽ,ColonyAudio/Flight/Waypoint_01,False,0.645,1,wav
+Recall,Flight,Gọi đội quay về,ColonyAudio/Flight/Recall_01,False,0.74,1,wav
+NectarSip,Harvest,Ong hút mật tại hoa,ColonyAudio/Harvest/NectarSip_01,False,0.438,1,wav
+NectarSip,Harvest,Ong hút mật tại hoa,ColonyAudio/Harvest/NectarSip_02,False,0.438,1,wav
+NectarSip,Harvest,Ong hút mật tại hoa,ColonyAudio/Harvest/NectarSip_03,False,0.438,1,wav
+PollenBrush,Harvest,Chân sau gom phấn trên nhị,ColonyAudio/Harvest/PollenBrush_01,False,0.346,1,wav
+PollenBrush,Harvest,Chân sau gom phấn trên nhị,ColonyAudio/Harvest/PollenBrush_02,False,0.346,1,wav
+PollenBrush,Harvest,Chân sau gom phấn trên nhị,ColonyAudio/Harvest/PollenBrush_03,False,0.346,1,wav
+LoadFull,Harvest,Đội đã lấy xong hàng và quay về,ColonyAudio/Harvest/LoadFull_01,False,0.37,1,wav
+NectarDeposit,Harvest,Kho xác nhận nhận mật,ColonyAudio/Harvest/NectarDeposit_01,False,0.438,1,wav
+NectarDeposit,Harvest,Kho xác nhận nhận mật,ColonyAudio/Harvest/NectarDeposit_02,False,0.438,1,wav
+NectarDeposit,Harvest,Kho xác nhận nhận mật,ColonyAudio/Harvest/NectarDeposit_03,False,0.438,1,wav
+PollenDeposit,Harvest,Kho xác nhận nhận phấn,ColonyAudio/Harvest/PollenDeposit_01,False,0.346,1,wav
+PollenDeposit,Harvest,Kho xác nhận nhận phấn,ColonyAudio/Harvest/PollenDeposit_02,False,0.346,1,wav
+PollenDeposit,Harvest,Kho xác nhận nhận phấn,ColonyAudio/Harvest/PollenDeposit_03,False,0.346,1,wav
+WaxDeposit,Harvest,Mẻ sáp được nhập kho,ColonyAudio/Harvest/WaxDeposit_01,False,0.178,1,wav
+WaxDeposit,Harvest,Mẻ sáp được nhập kho,ColonyAudio/Harvest/WaxDeposit_02,False,0.178,1,wav
+StorageFull,Harvest,"Kho hết chỗ, hàng còn trên ong",ColonyAudio/Harvest/StorageFull_01,False,0.37,1,wav
+CargoLost,Harvest,Rơi hàng khi buộc rút lui,ColonyAudio/Harvest/CargoLost_01,False,0.419,1,wav
+CargoLost,Harvest,Rơi hàng khi buộc rút lui,ColonyAudio/Harvest/CargoLost_02,False,0.419,1,wav
+BloomOpen,Harvest,Bãi hoa bắt đầu kỳ nở,ColonyAudio/Harvest/BloomOpen_01,False,0.74,1,wav
+BloomWilt,Harvest,Bãi hoa kết thúc kỳ nở,ColonyAudio/Harvest/BloomWilt_01,False,0.74,1,wav
+BuildStart,Hive,Đặt phòng và bắt đầu xây,ColonyAudio/Hive/BuildStart_01,False,0.251,1,wav
+BuildStart,Hive,Đặt phòng và bắt đầu xây,ColonyAudio/Hive/BuildStart_02,False,0.251,1,wav
+BuildWork,Hive,Thợ đắp một lớp sáp,ColonyAudio/Hive/BuildWork_01,False,0.251,1,wav
+BuildWork,Hive,Thợ đắp một lớp sáp,ColonyAudio/Hive/BuildWork_02,False,0.251,1,wav
+BuildWork,Hive,Thợ đắp một lớp sáp,ColonyAudio/Hive/BuildWork_03,False,0.251,1,wav
+BuildDone,Hive,Phòng chuyển sang hoạt động,ColonyAudio/Hive/BuildDone_01,False,0.985,1,wav
+QueueAdd,Hive,Thêm mẻ sáp hoặc lứa ấp vào hàng,ColonyAudio/Hive/QueueAdd_01,False,0.275,1,wav
+QueueCancel,Hive,Hủy một mục trong hàng,ColonyAudio/Hive/QueueCancel_01,False,0.275,1,wav
+WaxPress,Hive,Xưởng ép một mẻ sáp,ColonyAudio/Hive/WaxPress_01,False,0.324,1,wav
+WaxPress,Hive,Xưởng ép một mẻ sáp,ColonyAudio/Hive/WaxPress_02,False,0.324,1,wav
+Hatch,Hive,Nhộng nứt và ong mới chui ra,ColonyAudio/Hive/Hatch_01,False,0.251,1,wav
+Hatch,Hive,Nhộng nứt và ong mới chui ra,ColonyAudio/Hive/Hatch_02,False,0.251,1,wav
+Hatch,Hive,Nhộng nứt và ong mới chui ra,ColonyAudio/Hive/Hatch_03,False,0.251,1,wav
+QueenHatch,Hive,Chúa non nở tại buồng chúa,ColonyAudio/Hive/QueenHatch_01,False,1.13,1,wav
+Dance,Hive,Ong nhảy và ghim tuyến lặp,ColonyAudio/Hive/Dance_01,False,0.76,1,wav
+Dance,Hive,Ong nhảy và ghim tuyến lặp,ColonyAudio/Hive/Dance_02,False,0.76,1,wav
+TrainGuard,Hive,Hoàn thành huấn luyện vệ binh,ColonyAudio/Hive/TrainGuard_01,False,0.795,1,wav
+MutationUnlock,Hive,Mở bản thiết kế đột biến,ColonyAudio/Hive/MutationUnlock_01,False,0.985,1,wav
+MutationEquip,Hive,Viện gán đặc tính cho đội,ColonyAudio/Hive/MutationEquip_01,False,0.74,1,wav
+QueenUpgrade,Hive,Buồng chúa lên cấp,ColonyAudio/Hive/QueenUpgrade_01,False,1.13,1,wav
+FoundColony,Hive,Hoàn tất định cư hốc mới,ColonyAudio/Hive/FoundColony_01,False,1.13,1,wav
+AntTrail,Fauna,"Kiến bắt đầu bò lên thân cây, báo trước 6 giây",ColonyAudio/Fauna/AntTrail_01,False,0.465,1,wav
+AntTrail,Fauna,"Kiến bắt đầu bò lên thân cây, báo trước 6 giây",ColonyAudio/Fauna/AntTrail_02,False,0.465,1,wav
+AntTrail,Fauna,"Kiến bắt đầu bò lên thân cây, báo trước 6 giây",ColonyAudio/Fauna/AntTrail_03,False,0.465,1,wav
+AntSteal,Fauna,Kiến vừa lấy mật khỏi kho,ColonyAudio/Fauna/AntSteal_01,False,0.37,1,wav
+AntSteal,Fauna,Kiến vừa lấy mật khỏi kho,ColonyAudio/Fauna/AntSteal_02,False,0.37,1,wav
+SilkWarning,Fauna,Tơ nhện lóe sáng trước lối hẹp,ColonyAudio/Fauna/SilkWarning_01,False,0.765,1,wav
+SilkWarning,Fauna,Tơ nhện lóe sáng trước lối hẹp,ColonyAudio/Fauna/SilkWarning_02,False,0.765,1,wav
+SilkSnare,Fauna,Đội bị tơ giữ,ColonyAudio/Fauna/SilkSnare_01,False,0.85,1,wav
+SilkSnare,Fauna,Đội bị tơ giữ,ColonyAudio/Fauna/SilkSnare_02,False,0.85,1,wav
+SilkBreak,Fauna,Vệ binh gỡ xong tơ,ColonyAudio/Fauna/SilkBreak_01,False,0.415,1,wav
+SilkBreak,Fauna,Vệ binh gỡ xong tơ,ColonyAudio/Fauna/SilkBreak_02,False,0.415,1,wav
+SilkBreak,Fauna,Vệ binh gỡ xong tơ,ColonyAudio/Fauna/SilkBreak_03,False,0.415,1,wav
+HornetWarning,Fauna,"Vò vẽ do thám lộ diện, báo trước 3 giây",ColonyAudio/Fauna/HornetWarning_01,False,1.05,1,wav
+RivalSighted,Fauna,Trinh sát phát hiện đội ong đối thủ,ColonyAudio/Fauna/RivalSighted_01,False,0.74,1,wav
+BorerEggCrack,Fauna,"Trứng bọ phá sáp nứt, bắt đầu đếm 12 giây",ColonyAudio/Fauna/BorerEggCrack_01,False,0.251,1,wav
+BorerEggCrack,Fauna,"Trứng bọ phá sáp nứt, bắt đầu đếm 12 giây",ColonyAudio/Fauna/BorerEggCrack_02,False,0.251,1,wav
+BorerChew,Fauna,Bọ gặm phòng sáp,ColonyAudio/Fauna/BorerChew_01,False,0.324,1,wav
+BorerChew,Fauna,Bọ gặm phòng sáp,ColonyAudio/Fauna/BorerChew_02,False,0.324,1,wav
+BorerChew,Fauna,Bọ gặm phòng sáp,ColonyAudio/Fauna/BorerChew_03,False,0.324,1,wav
+BossArrival,Fauna,Vò vẽ đầu đàn vào vùng,ColonyAudio/Fauna/BossArrival_01,False,1.47,1,wav
+BossTelegraph,Fauna,Boss đánh dấu tuyến ở mốc 60 hoặc 30 phần trăm HP,ColonyAudio/Fauna/BossTelegraph_01,False,0.88,1,wav
+BossDive,Fauna,Boss lao vào tuyến sau 3 giây,ColonyAudio/Fauna/BossDive_01,False,0.74,1,wav
+BossDive,Fauna,Boss lao vào tuyến sau 3 giây,ColonyAudio/Fauna/BossDive_02,False,0.74,1,wav
+KatydidChirp,Fauna,Muỗm gọi trong bụi rậm,ColonyAudio/Fauna/KatydidChirp_01,False,0.346,1,wav
+KatydidChirp,Fauna,Muỗm gọi trong bụi rậm,ColonyAudio/Fauna/KatydidChirp_02,False,0.346,1,wav
+KatydidChirp,Fauna,Muỗm gọi trong bụi rậm,ColonyAudio/Fauna/KatydidChirp_03,False,0.346,1,wav
+DragonflyPass,Fauna,Chuồn chuồn lướt sát camera,ColonyAudio/Fauna/DragonflyPass_01,False,0.74,1,wav
+DragonflyPass,Fauna,Chuồn chuồn lướt sát camera,ColonyAudio/Fauna/DragonflyPass_02,False,0.74,1,wav
+ButterflyLeaves,Fauna,Cánh bướm sượt lá,ColonyAudio/Fauna/ButterflyLeaves_01,False,0.273,1,wav
+ButterflyLeaves,Fauna,Cánh bướm sượt lá,ColonyAudio/Fauna/ButterflyLeaves_02,False,0.273,1,wav
+GuardStrike,Combat,Vệ binh chạm đích khi tấn công,ColonyAudio/Combat/GuardStrike_01,False,0.415,1,wav
+GuardStrike,Combat,Vệ binh chạm đích khi tấn công,ColonyAudio/Combat/GuardStrike_02,False,0.415,1,wav
+GuardStrike,Combat,Vệ binh chạm đích khi tấn công,ColonyAudio/Combat/GuardStrike_03,False,0.415,1,wav
+Hit,Combat,Ong nhận sát thương,ColonyAudio/Combat/Hit_01,False,0.415,1,wav
+Hit,Combat,Ong nhận sát thương,ColonyAudio/Combat/Hit_02,False,0.415,1,wav
+Hit,Combat,Ong nhận sát thương,ColonyAudio/Combat/Hit_03,False,0.415,1,wav
+ShieldOn,Combat,Kích hoạt Che đàn,ColonyAudio/Combat/ShieldOn_01,False,0.88,1,wav
+ShieldOff,Combat,Che đàn hết hiệu lực,ColonyAudio/Combat/ShieldOff_01,False,0.74,1,wav
+PollenShield,Combat,Khiên phấn hấp thụ sát thương,ColonyAudio/Combat/PollenShield_01,False,0.88,1,wav
+PollenShield,Combat,Khiên phấn hấp thụ sát thương,ColonyAudio/Combat/PollenShield_02,False,0.88,1,wav
+WingPulse,Combat,Kỹ năng cánh rung làm trễ đòn địch,ColonyAudio/Combat/WingPulse_01,False,0.74,1,wav
+HoldPoint,Combat,Giữ điểm đủ 5 giây,ColonyAudio/Combat/HoldPoint_01,False,0.37,1,wav
+Reinforce,Combat,Viện binh đến điểm hẹn,ColonyAudio/Combat/Reinforce_01,False,0.74,1,wav
+Exhausted,Combat,Ong kiệt sức và trở về hồi phục,ColonyAudio/Combat/Exhausted_01,False,0.74,1,wav
+Recovered,Combat,Ong hồi phục xong,ColonyAudio/Combat/Recovered_01,False,0.74,1,wav
+Blockade,Combat,Kho tổ con bị phong tỏa,ColonyAudio/Combat/Blockade_01,False,1.05,1,wav
+BattleWon,Combat,Địch rút và vùng được giải vây,ColonyAudio/Combat/BattleWon_01,False,0.985,1,wav
+RainDrop,World,Giọt mưa từ lá rơi xuống vỏ nhãn,ColonyAudio/World/RainDrop_01,False,0.37,1,wav
+RainDrop,World,Giọt mưa từ lá rơi xuống vỏ nhãn,ColonyAudio/World/RainDrop_02,False,0.37,1,wav
+RainDrop,World,Giọt mưa từ lá rơi xuống vỏ nhãn,ColonyAudio/World/RainDrop_03,False,0.37,1,wav
+WindPulse,World,Xung gió qua mương bắt đầu ở C5,ColonyAudio/World/WindPulse_01,False,0.935,1,wav
+WindPulse,World,Xung gió qua mương bắt đầu ở C5,ColonyAudio/World/WindPulse_02,False,0.935,1,wav
+LeafRustle,World,Sinh vật chạm bụi lá,ColonyAudio/World/LeafRustle_01,False,0.346,1,wav
+LeafRustle,World,Sinh vật chạm bụi lá,ColonyAudio/World/LeafRustle_02,False,0.346,1,wav
+LeafRustle,World,Sinh vật chạm bụi lá,ColonyAudio/World/LeafRustle_03,False,0.346,1,wav
+DewCollect,World,Thu giọt sương ở lá,ColonyAudio/World/DewCollect_01,False,0.37,1,wav
+DewCollect,World,Thu giọt sương ở lá,ColonyAudio/World/DewCollect_02,False,0.37,1,wav
+ResinPeel,World,Lấy nhựa cây ở vỏ,ColonyAudio/World/ResinPeel_01,False,0.178,1,wav
+ResinPeel,World,Lấy nhựa cây ở vỏ,ColonyAudio/World/ResinPeel_02,False,0.178,1,wav
+Objective,Campaign,Hoàn tất một mục tiêu chương,ColonyAudio/Campaign/Objective_01,False,0.74,1,wav
+Checkpoint,Campaign,Người chơi vừa đạt mốc chính của chương,ColonyAudio/Campaign/Checkpoint_01,False,0.275,1,wav
+Retry,Campaign,Thử lại thử thách từ checkpoint,ColonyAudio/Campaign/Retry_01,False,0.74,1,wav
+ChapterClear,Campaign,Qua chương và mở vùng kế,ColonyAudio/Campaign/ChapterClear_01,False,1.13,1,wav
+Rally,Campaign,Đặt điểm tập hợp viện binh C6,ColonyAudio/Campaign/Rally_01,False,0.74,1,wav
+AllyParcel,Campaign,Kho đồng minh nhận đủ một kiện phấn C5,ColonyAudio/Campaign/AllyParcel_01,False,0.74,1,wav
+SharedDelivery,Campaign,Kho chung ghi nhận mật C6,ColonyAudio/Campaign/SharedDelivery_01,False,0.438,1,wav
+FestivalWin,Campaign,"Giao đủ mật và còn tổ con, kết chiến dịch",ColonyAudio/Campaign/FestivalWin_01,False,1.275,1,wav
+BeeNear,Ambience,Đội ong bay gần camera,ColonyAudio/Ambience/BeeNear,True,8.0,1,ogg
+BeeFar,Ambience,Đàn ong ở xa,ColonyAudio/Ambience/BeeFar,True,8.0,1,ogg
+GuardEscort,Ambience,Đội hộ tống đang bay,ColonyAudio/Ambience/GuardEscort,True,8.0,1,ogg
+HiveHum,Ambience,Nền bên trong bánh tổ,ColonyAudio/Ambience/HiveHum,True,8.0,1,ogg
+CicadaBed,Ambience,Ve rền theo từng đợt ở tầng tán,ColonyAudio/Ambience/CicadaBed,True,16.0,2,ogg
+ForestDay,Ambience,"Rừng ban ngày, lá và côn trùng xa",ColonyAudio/Ambience/ForestDay,True,16.0,2,ogg
+ForestNight,Ambience,"Đêm rừng, dế gọi ngắt quãng",ColonyAudio/Ambience/ForestNight,True,16.0,2,ogg
+RainCanopy,Ambience,Mưa nhỏ trên lá,ColonyAudio/Ambience/RainCanopy,True,16.0,2,ogg
+CreekBed,Ambience,Nước chảy ở mương,ColonyAudio/Ambience/CreekBed,True,16.0,2,ogg
+WaxWorkshop,Ambience,Xưởng đang ép sáp,ColonyAudio/Ambience/WaxWorkshop,True,8.0,1,ogg
+NectarGather,Ambience,"Đội đang thu mật, dừng lúc đầy hoặc hủy",ColonyAudio/Ambience/NectarGather,True,8.0,1,ogg
+PollenGather,Ambience,"Đội đang gom phấn, dừng khi cất cánh",ColonyAudio/Ambience/PollenGather,True,8.0,1,ogg
+HornetPatrol,Ambience,Vò vẽ đang tuần tra vùng,ColonyAudio/Ambience/HornetPatrol,True,8.0,1,ogg
+MotherHollow,Music,"Menu, C1 và bên trong tổ",ColonyAudio/Music/MotherHollow,True,48.0,2,ogg
+ForageTrail,Music,"Thám hiểm, kiếm ăn và mở đất C2–C5",ColonyAudio/Music/ForageTrail,True,40.0,2,ogg
+Siege,Music,"Giao tranh lớn, giai đoạn boss C6",ColonyAudio/Music/Siege,True,32.0,2,ogg
+FlowerFestival,Music,Hội hoa vải và đoạn kết,ColonyAudio/Music/FlowerFestival,True,38.4,2,ogg

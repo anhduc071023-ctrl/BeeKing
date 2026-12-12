@@ -1,0 +1,16 @@
+newmtl green
+Kd 0.2588 0.3765 0.2353
+d 1.000
+
+newmtl leaf
+Kd 0.3647 0.4667 0.2784
+d 1.000
+
+newmtl stem
+Kd 0.2902 0.3490 0.2078
+d 1.000
+
+newmtl pink
+Kd 0.7725 0.5451 0.5333
+d 1.000
+
